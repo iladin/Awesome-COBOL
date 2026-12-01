@@ -1,0 +1,702 @@
+{
+ "absaoss/cobrix": {
+  "archived": false,
+  "pushed": "2026-11-24",
+  "stars": 170
+ },
+ "ajlopez/cobolscript": {
+  "archived": false,
+  "pushed": "2020-12-12",
+  "stars": 224
+ },
+ "akabe1/akabe1-semgrep-rules": {
+  "archived": false,
+  "pushed": "2025-12-03",
+  "stars": 44
+ },
+ "andrescdo/cobol-crash-course": {
+  "archived": false,
+  "pushed": "2026-02-10",
+  "stars": 8
+ },
+ "apress/beg-cobol-for-programmers": {
+  "archived": false,
+  "pushed": "2017-03-28",
+  "stars": 116
+ },
+ "avishek-sen-gupta/cobol-rekt": {
+  "archived": false,
+  "pushed": "2026-10-27",
+  "stars": 169
+ },
+ "aws-samples/aws-mainframe-modernization-carddemo": {
+  "archived": false,
+  "pushed": "2025-10-16",
+  "stars": 305
+ },
+ "aws-samples/mainframe-data-utilities": {
+  "archived": false,
+  "pushed": "2025-08-25",
+  "stars": 45
+ },
+ "aws-samples/unlock-mainframe-data-files-on-aws": {
+  "archived": false,
+  "pushed": "2023-01-18",
+  "stars": 10
+ },
+ "ayoul3/cicspwn": {
+  "archived": false,
+  "pushed": "2020-10-23",
+  "stars": 88
+ },
+ "azac/cobol-on-wheelchair": {
+  "archived": false,
+  "pushed": "2024-08-10",
+  "stars": 1033
+ },
+ "azure-samples/legacy-modernization-agents": {
+  "archived": false,
+  "pushed": "2026-11-29",
+  "stars": 237
+ },
+ "ballerina-platform/module-ballerinax-copybook": {
+  "archived": false,
+  "pushed": "2026-10-22",
+  "stars": 62
+ },
+ "bluage/serverlesscobolforaws": {
+  "archived": false,
+  "pushed": "2021-03-12",
+  "stars": 20
+ },
+ "bmtas/coboltojson": {
+  "archived": false,
+  "pushed": "2024-12-28",
+  "stars": 7
+ },
+ "bmtas/jrecord": {
+  "archived": false,
+  "pushed": "2026-01-30",
+  "stars": 57
+ },
+ "broadcommfd/cobol-control-flow": {
+  "archived": false,
+  "pushed": "2026-06-30",
+  "stars": 17
+ },
+ "broadcommfd/code4z": {
+  "archived": false,
+  "pushed": "2026-11-06",
+  "stars": 14
+ },
+ "broadcommfd/debugger-for-mainframe": {
+  "archived": false,
+  "pushed": "2026-11-20",
+  "stars": 10
+ },
+ "cicsdev/cics-banking-sample-application-cbsa": {
+  "archived": true,
+  "pushed": "2026-07-03",
+  "stars": 46
+ },
+ "cicsdev/cics-genapp": {
+  "archived": false,
+  "pushed": "2026-07-10",
+  "stars": 42
+ },
+ "cicsdev/cics-java-liberty-restapp": {
+  "archived": false,
+  "pushed": "2026-07-27",
+  "stars": 9
+ },
+ "cloudflare/cobol-worker": {
+  "archived": false,
+  "pushed": "2026-04-23",
+  "stars": 40
+ },
+ "cloudflare/cobweb": {
+  "archived": false,
+  "pushed": "2026-04-23",
+  "stars": 401
+ },
+ "codefori/vscode-ibmi": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 431
+ },
+ "cschneid-the-elder/mapa": {
+  "archived": false,
+  "pushed": "2026-11-16",
+  "stars": 68
+ },
+ "daniel64/lspf": {
+  "archived": false,
+  "pushed": "2025-05-30",
+  "stars": 104
+ },
+ "didier-durand/lambda-cobol": {
+  "archived": false,
+  "pushed": "2023-04-06",
+  "stars": 49
+ },
+ "eclipse-che4z/che-che4z-lsp-for-cobol": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 121
+ },
+ "emacsmirror/cobol-mode": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 0
+ },
+ "etalab/taxe-fonciere": {
+  "archived": false,
+  "pushed": "2021-04-17",
+  "stars": 40
+ },
+ "fabasoad/setup-cobol-action": {
+  "archived": false,
+  "pushed": "2026-11-28",
+  "stars": 20
+ },
+ "foundatn-io/go-pic": {
+  "archived": false,
+  "pushed": "2026-06-01",
+  "stars": 9
+ },
+ "fsoft-ai4code/xmainframe": {
+  "archived": false,
+  "pushed": "2024-08-23",
+  "stars": 76
+ },
+ "fuzzymainframes/awesome-mainframes": {
+  "archived": false,
+  "pushed": "2026-09-20",
+  "stars": 118
+ },
+ "galasa-dev/galasa": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 16
+ },
+ "galasa-dev/simplatform": {
+  "archived": false,
+  "pushed": "2026-11-27",
+  "stars": 4
+ },
+ "gbeine/cobolunit": {
+  "archived": false,
+  "pushed": "2015-05-28",
+  "stars": 21
+ },
+ "ibm/bank-of-z": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 46
+ },
+ "ibm/dbb": {
+  "archived": false,
+  "pushed": "2026-11-10",
+  "stars": 82
+ },
+ "ibm/ibm-z-zos": {
+  "archived": false,
+  "pushed": "2026-11-12",
+  "stars": 469
+ },
+ "ibm/kubernetes-cobol": {
+  "archived": true,
+  "pushed": "2020-04-30",
+  "stars": 174
+ },
+ "ibm/tnz": {
+  "archived": false,
+  "pushed": "2026-11-23",
+  "stars": 96
+ },
+ "ibm/zopeneditor-about": {
+  "archived": false,
+  "pushed": "2026-10-28",
+  "stars": 66
+ },
+ "ibm/zopeneditor-sample": {
+  "archived": false,
+  "pushed": "2026-11-10",
+  "stars": 71
+ },
+ "icitry/fps.cob": {
+  "archived": false,
+  "pushed": "2026-06-13",
+  "stars": 98
+ },
+ "indece-official/go-ebcdic": {
+  "archived": false,
+  "pushed": "2023-05-30",
+  "stars": 11
+ },
+ "ionicabizau/node-cobol": {
+  "archived": false,
+  "pushed": "2025-02-13",
+  "stars": 729
+ },
+ "ionicabizau/node.cobol": {
+  "archived": false,
+  "pushed": "2025-02-14",
+  "stars": 165
+ },
+ "jjasghar/cobol-on-k8s": {
+  "archived": true,
+  "pushed": "2020-10-01",
+  "stars": 29
+ },
+ "jmsdnns/webbol": {
+  "archived": false,
+  "pushed": "2025-10-03",
+  "stars": 196
+ },
+ "jorenar/cobol.vim": {
+  "archived": false,
+  "pushed": "2025-12-22",
+  "stars": 11
+ },
+ "jrperin/cobol-copybook.jsonifier": {
+  "archived": false,
+  "pushed": "2025-03-25",
+  "stars": 25
+ },
+ "kmilne40/gibson": {
+  "archived": false,
+  "pushed": "2026-11-26",
+  "stars": 75
+ },
+ "krisds/koopa": {
+  "archived": false,
+  "pushed": "2026-10-31",
+  "stars": 59
+ },
+ "larandvit/ebcdic-parser": {
+  "archived": false,
+  "pushed": "2024-07-03",
+  "stars": 34
+ },
+ "lartu/ldpl": {
+  "archived": false,
+  "pushed": "2026-09-01",
+  "stars": 183
+ },
+ "lauryndbrown/cisp": {
+  "archived": false,
+  "pushed": "2017-04-28",
+  "stars": 144
+ },
+ "legsem/legstar-core2": {
+  "archived": false,
+  "pushed": "2026-09-13",
+  "stars": 24
+ },
+ "lewisjb/snek": {
+  "archived": false,
+  "pushed": "2022-10-24",
+  "stars": 15
+ },
+ "loveoss/awesome-cobol": {
+  "archived": false,
+  "pushed": "2020-05-28",
+  "stars": 185
+ },
+ "lowobservable/oec": {
+  "archived": false,
+  "pushed": "2026-02-08",
+  "stars": 66
+ },
+ "mainframed/mainframed": {
+  "archived": false,
+  "pushed": "2018-07-30",
+  "stars": 143
+ },
+ "marcsosduma/cobgdb": {
+  "archived": false,
+  "pushed": "2026-08-24",
+  "stars": 8
+ },
+ "marketsquare/robot-framework-mainframe-3270-library": {
+  "archived": false,
+  "pushed": "2026-10-16",
+  "stars": 47
+ },
+ "mcicolella/awesome-emulators-simulators": {
+  "archived": false,
+  "pushed": "2024-10-30",
+  "stars": 219
+ },
+ "meyfa/cobolcraft": {
+  "archived": false,
+  "pushed": "2026-06-28",
+  "stars": 706
+ },
+ "mikebharris/bams": {
+  "archived": false,
+  "pushed": "2026-05-28",
+  "stars": 8
+ },
+ "mikebharris/cobol-katas": {
+  "archived": false,
+  "pushed": "2020-03-15",
+  "stars": 26
+ },
+ "mikeroyal/cobol-guide": {
+  "archived": false,
+  "pushed": "2022-01-03",
+  "stars": 25
+ },
+ "morecobol/cobol.run": {
+  "archived": false,
+  "pushed": "2020-08-24",
+  "stars": 21
+ },
+ "morecobol/docker-gnucobol": {
+  "archived": false,
+  "pushed": "2018-07-15",
+  "stars": 24
+ },
+ "moshix/bricks_ts": {
+  "archived": false,
+  "pushed": "2026-11-02",
+  "stars": 41
+ },
+ "moshix/kicks": {
+  "archived": false,
+  "pushed": "2024-12-14",
+  "stars": 58
+ },
+ "moshix/mvs": {
+  "archived": false,
+  "pushed": "2026-09-09",
+  "stars": 228
+ },
+ "moxon6/cobol-js-emscripten": {
+  "archived": false,
+  "pushed": "2023-03-04",
+  "stars": 116
+ },
+ "mridoni/gix": {
+  "archived": false,
+  "pushed": "2023-02-03",
+  "stars": 36
+ },
+ "mridoni/gixsql": {
+  "archived": false,
+  "pushed": "2024-08-21",
+  "stars": 25
+ },
+ "mvs-sysgen/sysgen": {
+  "archived": false,
+  "pushed": "2026-11-17",
+  "stars": 116
+ },
+ "navikt/dsf": {
+  "archived": true,
+  "pushed": "2020-10-05",
+  "stars": 57
+ },
+ "neopragma/cobol-unit-test": {
+  "archived": false,
+  "pushed": "2021-03-26",
+  "stars": 123
+ },
+ "nibrobb/1brc-cobol": {
+  "archived": false,
+  "pushed": "2026-06-10",
+  "stars": 10
+ },
+ "ocamlpro/gnucobol": {
+  "archived": false,
+  "pushed": "2026-11-29",
+  "stars": 72
+ },
+ "ocamlpro/superbol-studio-oss": {
+  "archived": false,
+  "pushed": "2026-11-26",
+  "stars": 49
+ },
+ "olegkunitsyn/cobolget": {
+  "archived": false,
+  "pushed": "2023-09-27",
+  "stars": 9
+ },
+ "olegkunitsyn/gcblunit": {
+  "archived": false,
+  "pushed": "2021-02-27",
+  "stars": 9
+ },
+ "olegkunitsyn/gnucobol-debug": {
+  "archived": false,
+  "pushed": "2024-07-18",
+  "stars": 29
+ },
+ "olegkunitsyn/gnucobol-docker": {
+  "archived": false,
+  "pushed": "2021-05-22",
+  "stars": 5
+ },
+ "opencobolide/gnucobol-win32-mingw": {
+  "archived": false,
+  "pushed": "2020-07-23",
+  "stars": 17
+ },
+ "opencobolide/opencobolide": {
+  "archived": true,
+  "pushed": "2017-10-15",
+  "stars": 253
+ },
+ "openmainframeproject-internship/resources": {
+  "archived": false,
+  "pushed": "2022-04-11",
+  "stars": 103
+ },
+ "openmainframeproject/cobol-check": {
+  "archived": true,
+  "pushed": "2026-05-28",
+  "stars": 107
+ },
+ "openmainframeproject/cobol-programming-course": {
+  "archived": false,
+  "pushed": "2026-10-15",
+  "stars": 3675
+ },
+ "openmainframeproject/wg-cobol": {
+  "archived": false,
+  "pushed": "2022-06-22",
+  "stars": 8
+ },
+ "opensourcecobol/oc-dockerfile": {
+  "archived": false,
+  "pushed": "2019-06-17",
+  "stars": 7
+ },
+ "opensourcecobol/open-cobol-esql": {
+  "archived": false,
+  "pushed": "2026-03-06",
+  "stars": 69
+ },
+ "opensourcecobol/open-cobol-esql-4j": {
+  "archived": true,
+  "pushed": "2026-09-08",
+  "stars": 21
+ },
+ "opensourcecobol/opensource-cobol": {
+  "archived": false,
+  "pushed": "2025-08-01",
+  "stars": 90
+ },
+ "opensourcecobol/opensourcecobol4j": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 128
+ },
+ "otterkit/otterkit-cobol": {
+  "archived": true,
+  "pushed": "2024-02-08",
+  "stars": 251
+ },
+ "qgevans/wopo": {
+  "archived": false,
+  "pushed": "2024-02-15",
+  "stars": 38
+ },
+ "rattydave/docker-ubuntu-hercules-mvs": {
+  "archived": false,
+  "pushed": "2026-10-24",
+  "stars": 36
+ },
+ "rbanffy/3270font": {
+  "archived": false,
+  "pushed": "2026-02-13",
+  "stars": 2022
+ },
+ "rocketsoftware/cobol-fundamentals-training": {
+  "archived": false,
+  "pushed": "2025-05-23",
+  "stars": 30
+ },
+ "rocketsoftwarecobolandmainframe/bankdemo": {
+  "archived": false,
+  "pushed": "2026-11-05",
+  "stars": 30
+ },
+ "samanl33t/awesome-mainframe-hacking": {
+  "archived": false,
+  "pushed": "2025-01-29",
+  "stars": 503
+ },
+ "sdl-hercules-390/hyperion": {
+  "archived": false,
+  "pushed": "2026-11-25",
+  "stars": 361
+ },
+ "sentientsergio/cobol-legacy-benchmark-suite": {
+  "archived": false,
+  "pushed": "2024-10-30",
+  "stars": 32
+ },
+ "shamrice/cobol-examples": {
+  "archived": false,
+  "pushed": "2024-07-30",
+  "stars": 38
+ },
+ "shamrice/cobol-guest-book-webapp": {
+  "archived": false,
+  "pushed": "2022-10-15",
+  "stars": 9
+ },
+ "shaunlawrie/tictactobol": {
+  "archived": false,
+  "pushed": "2023-05-25",
+  "stars": 33
+ },
+ "sindresorhus/awesome": {
+  "archived": false,
+  "pushed": "2026-09-02",
+  "stars": 545522
+ },
+ "skills/modernize-your-legacy-code-with-github-copilot": {
+  "archived": false,
+  "pushed": "2026-04-15",
+  "stars": 39
+ },
+ "skunklabz/tk4-hercules": {
+  "archived": false,
+  "pushed": "2026-01-09",
+  "stars": 50
+ },
+ "slott56/stingray-reader": {
+  "archived": false,
+  "pushed": "2024-10-16",
+  "stars": 16
+ },
+ "sonarsource/sonar-custom-rules-examples": {
+  "archived": false,
+  "pushed": "2026-11-19",
+  "stars": 240
+ },
+ "spantree/tree-sitter-cobol-enterprise": {
+  "archived": false,
+  "pushed": "2026-04-24",
+  "stars": 8
+ },
+ "spgennard/vscode_cobol": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 52
+ },
+ "thospfuller/rcoboldi": {
+  "archived": false,
+  "pushed": "2024-08-07",
+  "stars": 15
+ },
+ "toricls/cobolambda": {
+  "archived": false,
+  "pushed": "2018-01-16",
+  "stars": 54
+ },
+ "ttaulli/modern-mainframe-development": {
+  "archived": false,
+  "pushed": "2021-12-05",
+  "stars": 23
+ },
+ "typecobolteam/typecobol": {
+  "archived": false,
+  "pushed": "2026-11-24",
+  "stars": 86
+ },
+ "uwol/proleap-cobol": {
+  "archived": false,
+  "pushed": "2024-03-24",
+  "stars": 47
+ },
+ "uwol/proleap-cobol-parser": {
+  "archived": false,
+  "pushed": "2026-03-01",
+  "stars": 212
+ },
+ "victorqribeiro/perceptroncobol": {
+  "archived": false,
+  "pushed": "2020-09-04",
+  "stars": 77
+ },
+ "walmartlabs/zecs": {
+  "archived": false,
+  "pushed": "2021-12-22",
+  "stars": 27
+ },
+ "whatweretheythinking/the-most-unexpected-project-ever": {
+  "archived": false,
+  "pushed": "2021-11-11",
+  "stars": 18
+ },
+ "xpmatteo/unit-testing-cobol": {
+  "archived": false,
+  "pushed": "2016-08-29",
+  "stars": 11
+ },
+ "yutaro-sakamoto/tree-sitter-cobol": {
+  "archived": false,
+  "pushed": "2026-10-29",
+  "stars": 39
+ },
+ "z390development/z390": {
+  "archived": false,
+  "pushed": "2026-11-22",
+  "stars": 80
+ },
+ "zalmane/copybook": {
+  "archived": false,
+  "pushed": "2026-09-23",
+  "stars": 33
+ },
+ "zorse-project/coboleval": {
+  "archived": false,
+  "pushed": "2024-05-09",
+  "stars": 45
+ },
+ "zorse-project/zorse": {
+  "archived": false,
+  "pushed": "2025-12-30",
+  "stars": 10
+ },
+ "zosconnect/zosconnect-sample-cobol-apirequester": {
+  "archived": false,
+  "pushed": "2023-02-28",
+  "stars": 17
+ },
+ "zowe/community": {
+  "archived": false,
+  "pushed": "2026-11-06",
+  "stars": 60
+ },
+ "zowe/zowe-cli": {
+  "archived": false,
+  "pushed": "2026-11-25",
+  "stars": 139
+ },
+ "zowe/zowe-cobol-language-support-intellij": {
+  "archived": false,
+  "pushed": "2026-06-15",
+  "stars": 9
+ },
+ "zowe/zowe-explorer-intellij": {
+  "archived": false,
+  "pushed": "2026-11-15",
+  "stars": 10
+ },
+ "zowe/zowe-explorer-vscode": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 196
+ },
+ "zowe/zowe-mcp": {
+  "archived": false,
+  "pushed": "2026-11-30",
+  "stars": 25
+ }
+}

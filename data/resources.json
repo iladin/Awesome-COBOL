@@ -1,0 +1,1043 @@
+{
+  "categories": [
+    {
+      "id": "compilers",
+      "title": "Compilers and Runtimes",
+      "icon": "⚙",
+      "blurb": "Ways to turn COBOL source into running programs, on mainframes, PCs, the JVM and even the browser.",
+      "sections": [
+        {
+          "title": "Open Source",
+          "items": [
+            {
+              "name": "GnuCOBOL",
+              "url": "https://gnucobol.sourceforge.io/",
+              "desc": "The free, mature COBOL compiler (formerly OpenCOBOL) that translates COBOL to C and builds with your system C compiler."
+            },
+            {
+              "name": "GnuCOBOL on SourceForge",
+              "url": "https://sourceforge.net/projects/gnucobol/",
+              "desc": "Official releases, source tarballs, bug tracker and discussion forums for GnuCOBOL."
+            },
+            {
+              "name": "OCamlPro/gnucobol",
+              "url": "https://github.com/OCamlPro/gnucobol",
+              "desc": "GitHub mirror of the GnuCOBOL SourceForge repository, handy for browsing, forking and CI."
+            },
+            {
+              "name": "opensource COBOL 4J",
+              "url": "https://github.com/opensourcecobol/opensourcecobol4j",
+              "desc": "Compiler that translates COBOL to Java so programs run on any JVM."
+            },
+            {
+              "name": "opensource COBOL",
+              "url": "https://github.com/opensourcecobol/opensource-cobol",
+              "desc": "OpenCOBOL-based compiler extended with Japan-specific features, translating COBOL to C."
+            },
+            {
+              "name": "Cobweb",
+              "url": "https://github.com/cloudflare/cobweb",
+              "desc": "COBOL to WebAssembly compiler from Cloudflare, built on GnuCOBOL and Emscripten."
+            },
+            {
+              "name": "Otterkit",
+              "url": "https://github.com/otterkit/otterkit-cobol",
+              "desc": "Standard COBOL 2023 compiler for 64-bit environments targeting .NET (archived)."
+            },
+            {
+              "name": "CobolScript",
+              "url": "https://github.com/ajlopez/CobolScript",
+              "desc": "Experimental COBOL compiler to JavaScript."
+            }
+          ]
+        },
+        {
+          "title": "Commercial",
+          "items": [
+            {
+              "name": "IBM Enterprise COBOL for z/OS",
+              "url": "https://www.ibm.com/products/cobol-compiler-zos",
+              "desc": "IBM's flagship optimizing COBOL compiler for the mainframe."
+            },
+            {
+              "name": "Rocket Visual COBOL",
+              "url": "https://www.rocketsoftware.com/products/cobol/visual-cobol-personal-edition",
+              "desc": "Formerly Micro Focus; COBOL for Windows, Linux, .NET and the JVM, with a free personal edition."
+            },
+            {
+              "name": "IBM COBOL for Linux on x86",
+              "url": "https://www.ibm.com/products/cobol-compiler-linux-x86",
+              "desc": "IBM's COBOL compiler for Linux on x86, source-compatible with Enterprise COBOL."
+            }
+          ]
+        },
+        {
+          "title": "Installers and Containers",
+          "items": [
+            {
+              "name": "GnuCOBOL Win32 MinGW",
+              "url": "https://github.com/OpenCobolIDE/GnuCOBOL-Win32-MinGW",
+              "desc": "Prebuilt GnuCOBOL binaries for Windows."
+            },
+            {
+              "name": "setup-cobol-action",
+              "url": "https://github.com/fabasoad/setup-cobol-action",
+              "desc": "GitHub Action that installs GnuCOBOL for CI pipelines."
+            },
+            {
+              "name": "gnucobol-docker",
+              "url": "https://github.com/OlegKunitsyn/gnucobol-docker",
+              "desc": "Docker image with GnuCOBOL ready to compile."
+            },
+            {
+              "name": "docker-gnucobol",
+              "url": "https://github.com/morecobol/docker-gnucobol",
+              "desc": "Docker container with GnuCOBOL prebuilt."
+            },
+            {
+              "name": "oc-dockerfile",
+              "url": "https://github.com/opensourcecobol/oc-dockerfile",
+              "desc": "Development environment with opensource COBOL and Open COBOL ESQL."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editors",
+      "title": "IDEs and Editors",
+      "icon": "✎",
+      "blurb": "Syntax highlighting, language servers and full IDEs, from VS Code to Vim.",
+      "items": [
+        {
+          "name": "COBOL Language Support (Che4z)",
+          "url": "https://github.com/eclipse-che4z/che-che4z-lsp-for-cobol",
+          "desc": "Language server with autocomplete, highlighting and diagnostics for COBOL and copybooks, used by VS Code and IntelliJ."
+        },
+        {
+          "name": "vscode_cobol (bitlang)",
+          "url": "https://github.com/spgennard/vscode_cobol",
+          "desc": "Popular VS Code extension for COBOL, JCL and Micro Focus directive files."
+        },
+        {
+          "name": "SuperBOL Studio OSS",
+          "url": "https://github.com/OCamlPro/superbol-studio-oss",
+          "desc": "VS Code extension and LSP server for GnuCOBOL with debugging and an Emacs mode."
+        },
+        {
+          "name": "IBM Z Open Editor",
+          "url": "https://github.com/IBM/zopeneditor-about",
+          "desc": "IBM's VS Code extension for Enterprise COBOL, PL/I, HLASM and JCL."
+        },
+        {
+          "name": "Code4z",
+          "url": "https://github.com/BroadcomMFD/code4z",
+          "desc": "Broadcom's VS Code extension pack for z/OS application developers."
+        },
+        {
+          "name": "COBOL Control Flow",
+          "url": "https://github.com/BroadcomMFD/cobol-control-flow",
+          "desc": "VS Code extension that draws a graph of a COBOL program's control flow."
+        },
+        {
+          "name": "Code for IBM i",
+          "url": "https://github.com/codefori/vscode-ibmi",
+          "desc": "VS Code extension for IBM i development, including ILE COBOL."
+        },
+        {
+          "name": "Zowe COBOL Language Support for IntelliJ",
+          "url": "https://github.com/zowe/zowe-cobol-language-support-intellij",
+          "desc": "COBOL language support plug-in for IntelliJ IDEA."
+        },
+        {
+          "name": "OpenCobolIDE",
+          "url": "https://github.com/OpenCobolIDE/OpenCobolIDE",
+          "desc": "Simple cross-platform COBOL IDE based on GnuCOBOL (archived, still widely used)."
+        },
+        {
+          "name": "Gix-IDE",
+          "url": "https://github.com/mridoni/gix",
+          "desc": "IDE for GnuCOBOL with a native debugger, ESQL and REST services."
+        },
+        {
+          "name": "COBOL.vim",
+          "url": "https://github.com/Jorenar/COBOL.vim",
+          "desc": "Modern COBOL syntax, indent and filetype support for Vim."
+        },
+        {
+          "name": "cobol-mode",
+          "url": "https://github.com/emacsmirror/cobol-mode",
+          "desc": "Emacs major mode for editing COBOL."
+        }
+      ]
+    },
+    {
+      "id": "tooling",
+      "title": "Language Tooling",
+      "icon": "⌬",
+      "blurb": "Parsers, grammars, debuggers and analyzers for understanding COBOL code.",
+      "sections": [
+        {
+          "title": "Parsers and Grammars",
+          "items": [
+            {
+              "name": "ProLeap COBOL Parser",
+              "url": "https://github.com/uwol/proleap-cobol-parser",
+              "desc": "ANTLR4-based COBOL parser that produces an AST and an abstract semantic graph."
+            },
+            {
+              "name": "ProLeap COBOL",
+              "url": "https://github.com/uwol/proleap-cobol",
+              "desc": "Analyze, execute and transform COBOL, built on the ProLeap parser."
+            },
+            {
+              "name": "TypeCobol",
+              "url": "https://github.com/TypeCobolTeam/TypeCobol",
+              "desc": "Incremental parser for IBM Enterprise COBOL 6 syntax, plus a typed COBOL extension."
+            },
+            {
+              "name": "Koopa",
+              "url": "https://github.com/krisds/koopa",
+              "desc": "COBOL parser generator for island-grammar parsing of real-world code."
+            },
+            {
+              "name": "tree-sitter-cobol",
+              "url": "https://github.com/yutaro-sakamoto/tree-sitter-cobol",
+              "desc": "Tree-sitter grammar for COBOL, for fast editor highlighting and code navigation."
+            },
+            {
+              "name": "tree-sitter-cobol-enterprise",
+              "url": "https://github.com/Spantree/tree-sitter-cobol-enterprise",
+              "desc": "Tree-sitter grammar for IBM Enterprise COBOL including EXEC CICS and EXEC SQL."
+            },
+            {
+              "name": "go-pic",
+              "url": "https://github.com/foundatn-io/go-pic",
+              "desc": "Parses COBOL PIC clauses and generates Go structs."
+            }
+          ]
+        },
+        {
+          "title": "Debuggers",
+          "items": [
+            {
+              "name": "gnucobol-debug",
+              "url": "https://github.com/OlegKunitsyn/gnucobol-debug",
+              "desc": "VS Code debugger for GnuCOBOL programs."
+            },
+            {
+              "name": "cobgdb",
+              "url": "https://github.com/marcsosduma/cobgdb",
+              "desc": "Full-screen terminal debugger for GnuCOBOL on Linux and Windows."
+            },
+            {
+              "name": "Debugger for Mainframe",
+              "url": "https://github.com/BroadcomMFD/debugger-for-mainframe",
+              "desc": "VS Code front end for InterTest for CICS and batch."
+            }
+          ]
+        },
+        {
+          "title": "Analysis and Reverse Engineering",
+          "items": [
+            {
+              "name": "cobol-rekt",
+              "url": "https://github.com/avishek-sen-gupta/cobol-rekt",
+              "desc": "Toolkit for reverse engineering legacy COBOL: flowcharts, control-flow graphs and more."
+            },
+            {
+              "name": "mapa",
+              "url": "https://github.com/cschneid-the-elder/mapa",
+              "desc": "Mainframe application portfolio analysis with ANTLR grammars for COBOL, CICS, Db2, IMS and JCL."
+            },
+            {
+              "name": "SonarQube custom rules examples",
+              "url": "https://github.com/SonarSource/sonar-custom-rules-examples",
+              "desc": "How to write your own SonarQube static analysis rules, including for COBOL."
+            },
+            {
+              "name": "Semgrep rules (akabe1)",
+              "url": "https://github.com/akabe1/akabe1-semgrep-rules",
+              "desc": "Semgrep rule collection that includes COBOL vulnerability checks."
+            }
+          ]
+        },
+        {
+          "title": "Package Managers",
+          "items": [
+            {
+              "name": "COBOLget",
+              "url": "https://github.com/OlegKunitsyn/cobolget",
+              "desc": "Package manager for GnuCOBOL libraries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "title": "Testing",
+      "icon": "✓",
+      "blurb": "Unit tests, terminal automation and test frameworks for COBOL and mainframe apps.",
+      "items": [
+        {
+          "name": "COBOL Check",
+          "url": "https://github.com/openmainframeproject/cobol-check",
+          "desc": "Open Mainframe Project unit testing framework for COBOL, in a readable test DSL."
+        },
+        {
+          "name": "cobol-unit-test",
+          "url": "https://github.com/neopragma/cobol-unit-test",
+          "desc": "Unit testing framework and samples for batch COBOL programs (the predecessor of COBOL Check)."
+        },
+        {
+          "name": "GCBLUnit",
+          "url": "https://github.com/OlegKunitsyn/gcblunit",
+          "desc": "Simple unit testing for GnuCOBOL, written in GnuCOBOL."
+        },
+        {
+          "name": "COBOLUnit",
+          "url": "https://github.com/gbeine/COBOLUnit",
+          "desc": "xUnit-style unit testing framework for OpenCOBOL."
+        },
+        {
+          "name": "Galasa",
+          "url": "https://github.com/galasa-dev/galasa",
+          "desc": "Open source deep integration test framework for mainframe and hybrid applications."
+        },
+        {
+          "name": "Galasa SimPlatform",
+          "url": "https://github.com/galasa-dev/simplatform",
+          "desc": "Simulated mainframe banking app with a 3270 interface for practicing test automation."
+        },
+        {
+          "name": "Robot Framework Mainframe 3270 Library",
+          "url": "https://github.com/MarketSquare/Robot-Framework-Mainframe-3270-Library",
+          "desc": "Drive 3270 terminal screens from Robot Framework tests."
+        },
+        {
+          "name": "tnz",
+          "url": "https://github.com/IBM/tnz",
+          "desc": "IBM's Python TN3270 library for scripting and automating mainframe screens."
+        },
+        {
+          "name": "unit-testing-cobol",
+          "url": "https://github.com/xpmatteo/unit-testing-cobol",
+          "desc": "Learning COBOL by practicing test-driven development."
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data and Interoperability",
+      "icon": "⇄",
+      "blurb": "Read copybooks and EBCDIC files from modern languages, or call COBOL from them.",
+      "sections": [
+        {
+          "title": "Copybooks and EBCDIC",
+          "items": [
+            {
+              "name": "Cobrix",
+              "url": "https://github.com/AbsaOSS/cobrix",
+              "desc": "COBOL copybook parser and EBCDIC data source for Apache Spark."
+            },
+            {
+              "name": "JRecord",
+              "url": "https://github.com/bmTas/JRecord",
+              "desc": "Read and write COBOL data files from Java and other JVM languages via copybooks."
+            },
+            {
+              "name": "LegStar Core2",
+              "url": "https://github.com/legsem/legstar-core2",
+              "desc": "Mainframe COBOL and Java data integration."
+            },
+            {
+              "name": "copybook (Python)",
+              "url": "https://github.com/zalmane/copybook",
+              "desc": "Python parser for COBOL copybooks."
+            },
+            {
+              "name": "Stingray Reader",
+              "url": "https://github.com/slott56/Stingray-Reader",
+              "desc": "Read COBOL files and complex spreadsheets in Python with an explicit schema."
+            },
+            {
+              "name": "Mainframe Data Utilities",
+              "url": "https://github.com/aws-samples/mainframe-data-utilities",
+              "desc": "AWS Python scripts to convert and unpack EBCDIC mainframe data."
+            },
+            {
+              "name": "ebcdic-parser",
+              "url": "https://github.com/larandvit/ebcdic-parser",
+              "desc": "Convert mainframe EBCDIC data into delimited Unicode text."
+            },
+            {
+              "name": "cobol-copybook.jsonifier",
+              "url": "https://github.com/jrperin/cobol-copybook.jsonifier",
+              "desc": "Parse EBCDIC mainframe files into JSON using a copybook."
+            },
+            {
+              "name": "RCOBOLDI",
+              "url": "https://github.com/thospfuller/rcoboldi",
+              "desc": "Import COBOL copybook data files into R data frames."
+            },
+            {
+              "name": "Ballerina copybook module",
+              "url": "https://github.com/ballerina-platform/module-ballerinax-copybook",
+              "desc": "Convert copybook data to JSON and back in Ballerina."
+            },
+            {
+              "name": "go-ebcdic",
+              "url": "https://github.com/indece-official/go-ebcdic",
+              "desc": "Go package and CLI for transcoding EBCDIC and UTF-8."
+            }
+          ]
+        },
+        {
+          "title": "Language Bridges",
+          "items": [
+            {
+              "name": "node-cobol",
+              "url": "https://github.com/IonicaBizau/node-cobol",
+              "desc": "Run COBOL code from Node.js."
+            },
+            {
+              "name": "node.cobol",
+              "url": "https://github.com/IonicaBizau/node.cobol",
+              "desc": "Run Node.js code from COBOL."
+            },
+            {"name": "CobolToJson", "url": "https://github.com/bmTas/CobolToJson", "desc": "Convert COBOL data files to and from JSON, from the author of JRecord."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "Databases and Embedded SQL",
+      "icon": "⛁",
+      "blurb": "Talk to relational databases from COBOL with EXEC SQL.",
+      "items": [
+        {
+          "name": "Open COBOL ESQL",
+          "url": "https://github.com/opensourcecobol/Open-COBOL-ESQL",
+          "desc": "Embedded SQL precompiler and runtime for COBOL with PostgreSQL."
+        },
+        {
+          "name": "GixSQL",
+          "url": "https://github.com/mridoni/gixsql",
+          "desc": "ESQL preprocessor and runtimes for GnuCOBOL with PostgreSQL, ODBC, MySQL, Oracle and SQLite."
+        },
+        {
+          "name": "Open COBOL ESQL 4J",
+          "url": "https://github.com/opensourcecobol/Open-COBOL-ESQL-4j",
+          "desc": "Embedded SQL for opensource COBOL 4J and PostgreSQL (archived)."
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Web, Cloud and Serverless",
+      "icon": "☁",
+      "blurb": "Yes, COBOL can serve web pages, run on Kubernetes and power serverless functions.",
+      "items": [
+        {
+          "name": "COBOL on Wheelchair",
+          "url": "https://github.com/azac/cobol-on-wheelchair",
+          "desc": "Micro web framework for COBOL, the famous one."
+        },
+        {
+          "name": "webbol",
+          "url": "https://github.com/jmsdnns/webbol",
+          "desc": "Minimal static web server written in COBOL."
+        },
+        {
+          "name": "cobol-worker",
+          "url": "https://github.com/cloudflare/cobol-worker",
+          "desc": "Template for running COBOL on Cloudflare Workers via WebAssembly."
+        },
+        {
+          "name": "cobol-js-emscripten",
+          "url": "https://github.com/moxon6/cobol-js-emscripten",
+          "desc": "Run GnuCOBOL programs in the browser with Emscripten."
+        },
+        {
+          "name": "cobolambda",
+          "url": "https://github.com/toricls/cobolambda",
+          "desc": "Serverless COBOL on AWS Lambda."
+        },
+        {
+          "name": "lambda-cobol",
+          "url": "https://github.com/didier-durand/lambda-cobol",
+          "desc": "AWS Lambda custom runtime for COBOL as a legacy modernization pattern."
+        },
+        {
+          "name": "cobol.run",
+          "url": "https://github.com/morecobol/cobol.run",
+          "desc": "Run serverless COBOL programs on Apache OpenWhisk."
+        },
+        {
+          "name": "kubernetes-cobol",
+          "url": "https://github.com/IBM/kubernetes-cobol",
+          "desc": "IBM code pattern for running a COBOL program on Kubernetes (archived)."
+        },
+        {
+          "name": "COBOL-on-k8s",
+          "url": "https://github.com/jjasghar/COBOL-on-k8s",
+          "desc": "ETL pipeline with COBOL on Kubernetes (archived)."
+        },
+        {
+          "name": "Serverless COBOL for AWS",
+          "url": "https://github.com/BluAge/ServerlessCOBOLforAWS",
+          "desc": "Blu Age documentation, samples and VS Code plug-in for serverless COBOL."
+        },
+        {
+          "name": "COBOL Guest Book Webapp",
+          "url": "https://github.com/shamrice/COBOL-Guest-Book-Webapp",
+          "desc": "Simple CGI guest book written in GnuCOBOL."
+        }
+      ]
+    },
+    {
+      "id": "mainframe",
+      "title": "Mainframe Platform",
+      "icon": "▦",
+      "blurb": "The world where most COBOL lives: z/OS tooling, CICS, emulators and terminals.",
+      "sections": [
+        {
+          "title": "Zowe and z/OS DevOps",
+          "items": [
+            {
+              "name": "Zowe",
+              "url": "https://www.zowe.org/",
+              "desc": "Open Mainframe Project framework that brings modern CLIs, APIs and IDE integration to z/OS."
+            },
+            {
+              "name": "Zowe Explorer for VS Code",
+              "url": "https://github.com/zowe/zowe-explorer-vscode",
+              "desc": "Browse data sets, USS files and jobs on z/OS from VS Code."
+            },
+            {
+              "name": "Zowe CLI",
+              "url": "https://github.com/zowe/zowe-cli",
+              "desc": "Command-line interface to z/OS for scripting and CI/CD."
+            },
+            {
+              "name": "Zowe Explorer for IntelliJ",
+              "url": "https://github.com/zowe/zowe-explorer-intellij",
+              "desc": "Work with z/OS data sets and jobs from IntelliJ IDEA."
+            },
+            {
+              "name": "Zowe MCP Server",
+              "url": "https://github.com/zowe/zowe-mcp",
+              "desc": "Model Context Protocol server that lets AI assistants work with z/OS through Zowe."
+            },
+            {
+              "name": "IBM Dependency Based Build samples",
+              "url": "https://github.com/IBM/dbb",
+              "desc": "Example scripts for IBM DBB, the build engine behind z/OS Git pipelines."
+            },
+            {
+              "name": "IBM-Z-zOS",
+              "url": "https://github.com/IBM/IBM-Z-zOS",
+              "desc": "IBM's community collection of z/OS samples, tools and files."
+            }
+          ]
+        },
+        {
+          "title": "CICS and Transaction Processing",
+          "items": [
+            {
+              "name": "KICKS",
+              "url": "https://github.com/moshix/kicks",
+              "desc": "CICS-compatible transaction processor for MVS 3.8 and z/OS."
+            },
+            {
+              "name": "BRICKS_TS",
+              "url": "https://github.com/moshix/BRICKS_TS",
+              "desc": "CICS-compatible transaction server."
+            },
+            {
+              "name": "CICS Java Liberty REST app",
+              "url": "https://github.com/cicsdev/cics-java-liberty-restapp",
+              "desc": "Sample JAX-RS app on Liberty that calls a CICS COBOL program."
+            },
+            {
+              "name": "z/OS Connect API requester sample",
+              "url": "https://github.com/zosconnect/zosconnect-sample-cobol-apirequester",
+              "desc": "CICS and IMS COBOL programs that call REST APIs through z/OS Connect."
+            }
+          ]
+        },
+        {
+          "title": "Emulators and Hobbyist Mainframes",
+          "items": [
+            {
+              "name": "Hercules (SDL Hyperion)",
+              "url": "https://github.com/SDL-Hercules-390/hyperion",
+              "desc": "Open source emulator for System/370, ESA/390 and z/Architecture."
+            },
+            {
+              "name": "MVS sysgen",
+              "url": "https://github.com/MVS-sysgen/sysgen",
+              "desc": "Automated MVS 3.8j system generation, a free way to run a classic mainframe OS."
+            },
+            {
+              "name": "tk4-hercules",
+              "url": "https://github.com/skunklabz/tk4-hercules",
+              "desc": "Dockerized TK4- MVS 3.8j on Hercules."
+            },
+            {
+              "name": "docker-ubuntu-hercules-mvs",
+              "url": "https://github.com/RattyDAVE/docker-ubuntu-hercules-mvs",
+              "desc": "Hercules and MVS in an Ubuntu container."
+            },
+            {
+              "name": "z390",
+              "url": "https://github.com/z390development/z390",
+              "desc": "Portable mainframe assembler and emulator that runs on Java."
+            },
+            {
+              "name": "lspf",
+              "url": "https://github.com/daniel64/lspf",
+              "desc": "Open source Linux version of the ISPF dialog manager."
+            },
+            {
+              "name": "moshix/mvs",
+              "url": "https://github.com/moshix/mvs",
+              "desc": "A big grab bag of useful mainframe tools and notes."
+            }
+          ]
+        },
+        {
+          "title": "Terminals and Fonts",
+          "items": [
+            {
+              "name": "3270font",
+              "url": "https://github.com/rbanffy/3270font",
+              "desc": "The classic IBM 3270 terminal font, in a modern format. It looks great in any editor."
+            },
+            {
+              "name": "oec",
+              "url": "https://github.com/lowobservable/oec",
+              "desc": "Connect a real IBM 3270 terminal to modern hosts."
+            }
+          ]
+        },
+        {
+          "title": "Security",
+          "items": [
+            {
+              "name": "CICSpwn",
+              "url": "https://github.com/ayoul3/cicspwn",
+              "desc": "Tool for pentesting CICS transaction servers."
+            },
+            {
+              "name": "Mainframed",
+              "url": "https://github.com/mainframed/Mainframed",
+              "desc": "Mainframe security auditing scripts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modernization",
+      "title": "Modernization and AI",
+      "icon": "✦",
+      "blurb": "Migrating, translating and understanding COBOL estates, increasingly with LLMs.",
+      "items": [
+        {
+          "name": "Legacy Modernization Agents",
+          "url": "https://github.com/Azure-Samples/Legacy-Modernization-Agents",
+          "desc": "Microsoft sample using AI agents to migrate COBOL to Java Quarkus."
+        },
+        {
+          "name": "Modernize legacy code with GitHub Copilot",
+          "url": "https://github.com/skills/modernize-your-legacy-code-with-github-copilot",
+          "desc": "GitHub Skills exercise that converts a COBOL accounting system to Node.js."
+        },
+        {
+          "name": "COBOLEval",
+          "url": "https://github.com/zorse-project/COBOLEval",
+          "desc": "Benchmark for evaluating LLM-generated COBOL."
+        },
+        {
+          "name": "Zorse",
+          "url": "https://github.com/zorse-project/zorse",
+          "desc": "Open project training LLMs on mainframe languages."
+        },
+        {
+          "name": "XMainframe",
+          "url": "https://github.com/FSoft-AI4Code/XMainframe",
+          "desc": "Language model specialized for mainframe modernization."
+        },
+        {
+          "name": "COBOL Legacy Benchmark Suite",
+          "url": "https://github.com/sentientsergio/COBOL-Legacy-Benchmark-Suite",
+          "desc": "Realistic COBOL portfolio system built for testing LLM translation tools."
+        },
+        {
+          "name": "AWS Mainframe Modernization",
+          "url": "https://aws.amazon.com/mainframe-modernization/",
+          "desc": "AWS managed service for refactoring or replatforming mainframe COBOL workloads."
+        },
+        {
+          "name": "Unlock mainframe data files on AWS",
+          "url": "https://github.com/aws-samples/unlock-mainframe-data-files-on-aws",
+          "desc": "Sample pipeline that migrates mainframe data files to AWS."
+        }
+      ]
+    },
+    {
+      "id": "samples",
+      "title": "Sample Applications",
+      "icon": "▤",
+      "blurb": "Realistic COBOL applications to read, run and learn from.",
+      "items": [
+        {
+          "name": "AWS CardDemo",
+          "url": "https://github.com/aws-samples/aws-mainframe-modernization-carddemo",
+          "desc": "Full credit card management app in COBOL, CICS, VSAM and JCL."
+        },
+        {
+          "name": "CICS GenApp",
+          "url": "https://github.com/cicsdev/cics-genapp",
+          "desc": "IBM's General Insurance Application, a classic CICS COBOL sample."
+        },
+        {
+          "name": "CICS Banking Sample Application",
+          "url": "https://github.com/cicsdev/cics-banking-sample-application-cbsa",
+          "desc": "IBM's CICS banking sample in COBOL with modern front ends (archived)."
+        },
+        {
+          "name": "Bank of Z",
+          "url": "https://github.com/IBM/Bank-of-Z",
+          "desc": "IBM sample application showing how to work with mainframe software."
+        },
+        {
+          "name": "BankDemo",
+          "url": "https://github.com/RocketSoftwareCOBOLandMainframe/BankDemo",
+          "desc": "Rocket Enterprise Developer tutorials and demo banking application."
+        },
+        {
+          "name": "zECS",
+          "url": "https://github.com/walmartlabs/zECS",
+          "desc": "Walmart's z/OS-based enterprise cache service, written in COBOL for CICS."
+        },
+        {
+          "name": "DSF",
+          "url": "https://github.com/navikt/DSF",
+          "desc": "Norway's real national insurance system source, published by NAV (archived)."
+        },
+        {
+          "name": "taxe-fonciere",
+          "url": "https://github.com/etalab/taxe-fonciere",
+          "desc": "France's property tax calculation source code, published by Etalab."
+        },
+        {
+          "name": "BAMS",
+          "url": "https://github.com/mikebharris/BAMS",
+          "desc": "Attendee management system written as a deliberately legacy-style GnuCOBOL app."
+        },
+        {
+          "name": "IBM Z Open Editor samples",
+          "url": "https://github.com/IBM/zopeneditor-sample",
+          "desc": "Sample COBOL, PL/I and JCL for trying IBM Z Open Editor."
+        }
+      ]
+    },
+    {
+      "id": "fun",
+      "title": "Fun and Unusual Projects",
+      "icon": "★",
+      "blurb": "Proof that COBOL can do anything if you are stubborn enough.",
+      "items": [
+        {
+          "name": "CobolCraft",
+          "url": "https://github.com/meyfa/CobolCraft",
+          "desc": "A Minecraft server written in COBOL."
+        },
+        {
+          "name": "FPS.cob",
+          "url": "https://github.com/icitry/FPS.cob",
+          "desc": "A first-person shooter written in COBOL."
+        },
+        {
+          "name": "Cisp",
+          "url": "https://github.com/lauryndbrown/Cisp",
+          "desc": "A Common Lisp interpreter built in COBOL."
+        },
+        {
+          "name": "perceptronCobol",
+          "url": "https://github.com/victorqribeiro/perceptronCobol",
+          "desc": "A perceptron neural network in COBOL."
+        },
+        {
+          "name": "1brc-cobol",
+          "url": "https://github.com/nibrobb/1brc-cobol",
+          "desc": "A COBOL entry for the One Billion Row Challenge."
+        },
+        {
+          "name": "WOPO",
+          "url": "https://github.com/qgevans/WOPO",
+          "desc": "An IRC bot written in COBOL-74."
+        },
+        {
+          "name": "Discord bot in COBOL",
+          "url": "https://github.com/whatweretheythinking/the-most-unexpected-project-ever",
+          "desc": "A Discord bot written (almost) entirely in COBOL."
+        },
+        {
+          "name": "snek",
+          "url": "https://github.com/lewisjb/snek",
+          "desc": "Snake in COBOL using ncurses."
+        },
+        {
+          "name": "TicTacTOBOL",
+          "url": "https://github.com/ShaunLawrie/TicTacTOBOL",
+          "desc": "Tic-tac-toe in COBOL, written for learning."
+        },
+        {
+          "name": "LDPL",
+          "url": "https://github.com/Lartu/ldpl",
+          "desc": "A COBOL-inspired language that compiles to C++."
+        },
+        {
+          "name": "GIBSON",
+          "url": "https://github.com/kmilne40/GIBSON",
+          "desc": "Simulated z/OS mainframe for learning and security practice."
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Courses and Tutorials",
+      "icon": "✐",
+      "blurb": "Free and paid ways to learn COBOL, from your first DISPLAY to CICS.",
+      "items": [
+        {
+          "name": "COBOL Programming Course",
+          "url": "https://github.com/openmainframeproject/cobol-programming-course",
+          "desc": "Open Mainframe Project's free getting-started course with labs, the most starred COBOL repo on GitHub."
+        },
+        {
+          "name": "COBOL Programming with VSCode (Coursera)",
+          "url": "https://www.coursera.org/learn/cobol-programming-vscode",
+          "desc": "IBM's Coursera course built on the Open Mainframe Project material."
+        },
+        {
+          "name": "IBM Z Xplore",
+          "url": "https://www.ibm.com/products/z/resources/zxplore",
+          "desc": "Free hands-on learning platform with a real z/OS system and COBOL challenges."
+        },
+        {
+          "name": "IBM Z Mainframe Skills Depot",
+          "url": "https://www.ibm.com/z/resources/mainframe-skills",
+          "desc": "IBM's catalog of free mainframe and COBOL training."
+        },
+        {
+          "name": "COBOL fundamentals training (Rocket)",
+          "url": "https://github.com/RocketSoftware/cobol-fundamentals-training",
+          "desc": "Rocket Software's COBOL fundamentals training material."
+        },
+        {
+          "name": "COBOL Guide",
+          "url": "https://github.com/mikeroyal/COBOL-Guide",
+          "desc": "A broad guide to COBOL, tools and mainframe careers."
+        },
+        {
+          "name": "COBOL Examples",
+          "url": "https://github.com/shamrice/COBOL-Examples",
+          "desc": "Example programs that demonstrate COBOL syntax and features one by one."
+        },
+        {
+          "name": "COBOL katas",
+          "url": "https://github.com/mikebharris/COBOL-katas",
+          "desc": "Classic programming katas with GnuCOBOL solutions."
+        },
+        {
+          "name": "cobol-crash-course",
+          "url": "https://github.com/AndresCdo/cobol-crash-course",
+          "desc": "Lectures, examples and tools for learning COBOL."
+        },
+        {
+          "name": "Open Mainframe Project Mentorship",
+          "url": "https://github.com/openmainframeproject-internship/resources",
+          "desc": "Resources from the Open Mainframe Project mentorship program."
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "title": "Books",
+      "icon": "❡",
+      "blurb": "Paper and PDF, old and new.",
+      "items": [
+        {
+          "name": "Beginning COBOL for Programmers",
+          "url": "https://www.oreilly.com/library/view/beginning-cobol-for/9781430262534/",
+          "desc": "Michael Coughlan (Apress, 2014). A thorough modern introduction for people who already code."
+        },
+        {
+          "name": "Beginning COBOL for Programmers source code",
+          "url": "https://github.com/Apress/beg-cobol-for-programmers",
+          "desc": "The book's example programs."
+        },
+        {
+          "name": "Modern Mainframe Development",
+          "url": "https://www.oreilly.com/library/view/modern-mainframe-development/9781098107017/",
+          "desc": "Tom Taulli (O'Reilly, 2022). COBOL, databases and next-generation approaches."
+        },
+        {
+          "name": "Modern Mainframe Development code",
+          "url": "https://github.com/ttaulli/Modern-mainframe-development",
+          "desc": "Companion code for Taulli's book."
+        },
+        {
+          "name": "Murach's Mainframe COBOL",
+          "url": "https://www.abebooks.com/9781890774240/murachs-mainframe-cobol-Murach-Mike-1890774243/plp",
+          "desc": "Mike Murach, Anne Prince and Raul Menendez. The classic workplace guide to IBM mainframe COBOL."
+        },
+        {
+          "name": "GnuCOBOL Programmer's Guide",
+          "url": "https://gnucobol.sourceforge.io/HTML/gnucobpg.html",
+          "desc": "Gary Cutler's free, complete guide to GnuCOBOL."
+        },
+        {
+          "name": "GnuCOBOL cheat sheet",
+          "url": "https://ocamlpro.github.io/cobol-cheat-sheets/gnucobol-cs.pdf",
+          "desc": "OCamlPro's printable quick reference for GnuCOBOL compiler options and syntax."
+        },
+        {
+          "name": "GnuCOBOL guides",
+          "url": "https://gnucobol.sourceforge.io/guides.html",
+          "desc": "All official GnuCOBOL manuals and quick references."
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Reference and Standards",
+      "icon": "§",
+      "blurb": "The language as defined, and as implemented.",
+      "items": [
+        {
+          "name": "ISO/IEC 1989:2023",
+          "url": "https://www.iso.org/standard/74527.html",
+          "desc": "The current international COBOL standard."
+        },
+        {
+          "name": "Enterprise COBOL for z/OS documentation",
+          "url": "https://www.ibm.com/support/pages/enterprise-cobol-zos-documentation-library",
+          "desc": "IBM's language reference, programming guide and migration guide for every release."
+        },
+        {
+          "name": "Rocket Visual COBOL documentation",
+          "url": "https://www.microfocus.com/documentation/visual-cobol/",
+          "desc": "Language reference and product docs for Visual COBOL."
+        },
+        {
+          "name": "COBOL on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/COBOL",
+          "desc": "History, design, standards and criticism, in one place."
+        },
+        {
+          "name": "List of COBOL software and tools",
+          "url": "https://en.wikipedia.org/wiki/List_of_COBOL_software_and_tools",
+          "desc": "Wikipedia's list of COBOL compilers and tools."
+        },
+        {
+          "name": "Rosetta Code: COBOL",
+          "url": "https://rosettacode.org/wiki/Category:COBOL",
+          "desc": "Hundreds of programming tasks solved in COBOL, side by side with other languages."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Communities",
+      "icon": "☏",
+      "blurb": "Where COBOL people talk.",
+      "items": [
+        {
+          "name": "Open Mainframe Project",
+          "url": "https://openmainframeproject.org/",
+          "desc": "Linux Foundation home of Zowe, COBOL Check, the COBOL course and more."
+        },
+        {
+          "name": "OMP COBOL Working Group",
+          "url": "https://github.com/openmainframeproject/wg-cobol",
+          "desc": "Open Mainframe Project working group for COBOL."
+        },
+        {
+          "name": "Zowe community",
+          "url": "https://github.com/zowe/community",
+          "desc": "Zowe squads, meetings and contribution guides."
+        },
+        {
+          "name": "GnuCOBOL discussion",
+          "url": "https://sourceforge.net/p/gnucobol/discussion/",
+          "desc": "Forums for GnuCOBOL help and development."
+        },
+        {
+          "name": "r/cobol",
+          "url": "https://www.reddit.com/r/cobol/",
+          "desc": "Reddit community for COBOL programmers."
+        },
+        {
+          "name": "r/mainframe",
+          "url": "https://www.reddit.com/r/mainframe/",
+          "desc": "Reddit community for the wider mainframe world."
+        },
+        {
+          "name": "comp.lang.cobol",
+          "url": "https://groups.google.com/g/comp.lang.cobol",
+          "desc": "The long-running Usenet group, readable through Google Groups."
+        },
+        {
+          "name": "IBM Z and LinuxONE Community",
+          "url": "https://community.ibm.com/community/user/ibmz-and-linuxone/home",
+          "desc": "IBM's forums and blogs for Z, including COBOL."
+        },
+        {
+          "name": "Planet Mainframe",
+          "url": "https://planetmainframe.com/",
+          "desc": "News, opinion and careers for the mainframe community."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Related Lists",
+      "icon": "∞",
+      "blurb": "More curated goodness.",
+      "items": [
+        {
+          "name": "Awesome Mainframes",
+          "url": "https://github.com/FuzzyMainframes/Awesome-Mainframes",
+          "desc": "Mainframe resources and projects."
+        },
+        {
+          "name": "Awesome Mainframe Hacking",
+          "url": "https://github.com/samanL33T/Awesome-Mainframe-Hacking",
+          "desc": "Mainframe security resources."
+        },
+        {
+          "name": "Awesome Emulators and Simulators",
+          "url": "https://github.com/mcicolella/awesome-emulators-simulators",
+          "desc": "Emulators for PCs, home computers, mainframes and more."
+        },
+        {
+          "name": "loveOSS/awesome-cobol",
+          "url": "https://github.com/loveOSS/awesome-cobol",
+          "desc": "An earlier COBOL list in the awesome-python style."
+        },
+        {
+          "name": "Awesome",
+          "url": "https://github.com/sindresorhus/awesome",
+          "desc": "The list of awesome lists."
+        }
+      ]
+    }
+  ]
+}

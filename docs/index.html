@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awesome COBOL</title>
+  <meta name="description" content="A curated, searchable list of COBOL compilers, tools, libraries, learning resources and communities, from the mainframe to WebAssembly.">
+  <meta name="theme-color" content="#05090a">
+  <meta property="og:title" content="Awesome COBOL">
+  <meta property="og:description" content="Everything COBOL in one place: compilers, IDEs, testing, mainframe tooling, modernization, books and communities.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iladin.github.io/Awesome-COBOL/">
+  <meta property="og:image" content="https://iladin.github.io/Awesome-COBOL/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to the catalog</a>
+  <canvas id="cards" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Awesome COBOL home">
+      <span class="brand-mark" aria-hidden="true">▦</span><span>AWESOME<span class="dim">.CBL</span></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#catalog">Catalog</a>
+      <a href="#anatomy">Anatomy</a>
+      <a href="#timeline">Timeline</a>
+      <a class="gh" href="https://github.com/iladin/Awesome-COBOL">GitHub</a>
+      <button id="theme" class="theme" type="button" aria-label="Switch theme" title="Switch between CRT and punch card themes">
+        <span class="t-crt">CRT</span><span class="t-card">CARD</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">IDENTIFICATION DIVISION.</p>
+        <h1 class="title" aria-label="Awesome COBOL">
+          <span class="glitch" data-text="AWESOME">AWESOME</span>
+          <span class="glitch big" data-text="COBOL">COBOL</span>
+        </h1>
+        <p class="lede">Every COBOL compiler, editor, test framework, mainframe tool, course, book and community worth knowing, in one place. From 1959 punch cards to WebAssembly and AI agents.</p>
+        <div class="cta">
+          <a class="btn primary" href="#catalog">Browse the catalog <span aria-hidden="true">↓</span></a>
+          <a class="btn" href="https://github.com/iladin/Awesome-COBOL">★ Star on GitHub</a>
+        </div>
+      </div>
+
+      <div class="crt" role="img" aria-label="A terminal compiling and running a COBOL program that prints the number of resources in this list">
+        <div class="crt-bar"><span></span><span></span><span></span><em>awesome.cbl</em></div>
+        <pre class="crt-screen"><code id="typer"></code><span class="cursor" aria-hidden="true">█</span></pre>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance">
+      <div><b data-count="1959">1959</b><span>first specification</span></div>
+      <div><b id="stat-res" data-count="0">0</b><span>curated resources</span></div>
+      <div><b id="stat-cat" data-count="0">0</b><span>categories</span></div>
+      <div><b data-count="2023">2023</b><span>latest ISO standard</span></div>
+    </section>
+
+    <section id="catalog" class="catalog">
+      <header class="sec-head">
+        <p class="kicker">DATA DIVISION.</p>
+        <h2>The catalog</h2>
+        <p>Search everything, or filter by category. Press <kbd>/</kbd> to jump to the search box.</p>
+      </header>
+
+      <div class="toolbar">
+        <label class="cmd">
+          <span aria-hidden="true">COMMAND ===&gt;</span>
+          <input id="q" type="search" placeholder="gnucobol, copybook, cics, vs code…" autocomplete="off" spellcheck="false" aria-label="Search resources">
+        </label>
+        <label class="sort">
+          <span>SORT</span>
+          <select id="sort" aria-label="Sort resources">
+            <option value="curated">Curated</option>
+            <option value="stars">Most stars</option>
+            <option value="name">A to Z</option>
+          </select>
+        </label>
+      </div>
+      <div id="chips" class="chips" role="toolbar" aria-label="Filter by category"></div>
+      <p id="count" class="count" aria-live="polite"></p>
+      <div id="results"></div>
+    </section>
+
+    <section id="anatomy" class="anatomy">
+      <header class="sec-head">
+        <p class="kicker">ENVIRONMENT DIVISION.</p>
+        <h2>Anatomy of a COBOL program</h2>
+        <p>Every COBOL program is organized into four divisions. Here is a tiny one you can compile with GnuCOBOL: <code>cobc -x -free hello.cbl &amp;&amp; ./hello</code>.</p>
+      </header>
+      <div class="anatomy-grid">
+        <pre class="code" tabindex="0"><code><span class="ln">000100</span> <span class="d1">IDENTIFICATION DIVISION.</span>
+<span class="ln">000200</span> PROGRAM-ID. HELLO.
+<span class="ln">000300</span> <span class="d2">ENVIRONMENT DIVISION.</span>
+<span class="ln">000400</span> CONFIGURATION SECTION.
+<span class="ln">000500</span> <span class="d3">DATA DIVISION.</span>
+<span class="ln">000600</span> WORKING-STORAGE SECTION.
+<span class="ln">000700</span> 01 WS-NAME     PIC X(10) VALUE "WORLD".
+<span class="ln">000800</span> 01 WS-COUNT    PIC 9(2)  VALUE ZERO.
+<span class="ln">000900</span> <span class="d4">PROCEDURE DIVISION.</span>
+<span class="ln">001000</span>     PERFORM 3 TIMES
+<span class="ln">001100</span>         ADD 1 TO WS-COUNT
+<span class="ln">001200</span>         DISPLAY "HELLO, " FUNCTION TRIM(WS-NAME)
+<span class="ln">001250</span>                 " #" WS-COUNT
+<span class="ln">001300</span>     END-PERFORM
+<span class="ln">001400</span>     STOP RUN.</code></pre>
+        <ol class="divs">
+          <li class="d1"><b>Identification</b><span>Names the program. Every program needs a <code>PROGRAM-ID</code>.</span></li>
+          <li class="d2"><b>Environment</b><span>Describes the machine and the files the program uses.</span></li>
+          <li class="d3"><b>Data</b><span>Declares every variable up front. <code>PIC X(10)</code> is ten characters, <code>PIC 9(2)</code> is a two-digit number.</span></li>
+          <li class="d4"><b>Procedure</b><span>The logic, written in English-like statements that end with a period.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline">
+      <header class="sec-head">
+        <p class="kicker">PROCEDURE DIVISION.</p>
+        <h2>Sixty-plus years of COBOL</h2>
+      </header>
+      <ol class="tl">
+        <li><time>1959</time><b>CODASYL is born</b><span>Industry and government meet at the Pentagon to design a common business language, drawing heavily on Grace Hopper's FLOW-MATIC.</span></li>
+        <li><time>1960</time><b>COBOL-60</b><span>The first specification is published. In December the same program runs on two different manufacturers' machines.</span></li>
+        <li><time>1968</time><b>ANSI COBOL</b><span>The first American national standard unifies competing dialects.</span></li>
+        <li><time>1974</time><b>COBOL-74</b><span>The second ANSI standard revises and extends the language.</span></li>
+        <li><time>1985</time><b>COBOL-85</b><span>Structured programming arrives: scope terminators like <code>END-IF</code> and inline <code>PERFORM</code>.</span></li>
+        <li><time>2002</time><b>Object-oriented COBOL</b><span>The first ISO standard adds classes, methods, pointers and user-defined functions.</span></li>
+        <li><time>2014</time><b>COBOL 2014</b><span>A revision adds IEEE 754 floating point, dynamic-capacity tables and method overloading.</span></li>
+        <li><time>2020</time><b>COBOL in the headlines</b><span>Pandemic unemployment surges put state COBOL systems in the news, and the Open Mainframe Project launches its free COBOL course.</span></li>
+        <li><time>2023</time><b>ISO/IEC 1989:2023</b><span>The latest standard is published, and GnuCOBOL 3.2 ships after two years of work.</span></li>
+        <li class="now"><time>Today</time><b>Still running</b><span>COBOL compiles to the JVM and WebAssembly, runs serverless, and is being read and translated by AI agents.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="stop">STOP RUN.</p>
+    <p>A community list, released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Linked projects keep their own licenses. <a href="https://github.com/iladin/Awesome-COBOL/blob/main/contributing.md">Suggest a resource</a>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
