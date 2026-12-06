@@ -15,6 +15,11 @@
               "desc": "The free, mature COBOL compiler (formerly OpenCOBOL) that translates COBOL to C and builds with your system C compiler."
             },
             {
+              "name": "gcobol (GCC COBOL)",
+              "url": "https://gcc.gnu.org/onlinedocs/gcobol/gcobol.html",
+              "desc": "The COBOL front end in GCC since 15.1, compiling ISO 2023 COBOL with IBM and Micro Focus extensions straight to native code on 64-bit Linux."
+            },
+            {
               "name": "GnuCOBOL on SourceForge",
               "url": "https://sourceforge.net/projects/gnucobol/",
               "desc": "Official releases, source tarballs, bug tracker and discussion forums for GnuCOBOL."
@@ -406,7 +411,11 @@
               "url": "https://github.com/IonicaBizau/node.cobol",
               "desc": "Run Node.js code from COBOL."
             },
-            {"name": "CobolToJson", "url": "https://github.com/bmTas/CobolToJson", "desc": "Convert COBOL data files to and from JSON, from the author of JRecord."}
+            {
+              "name": "CobolToJson",
+              "url": "https://github.com/bmTas/CobolToJson",
+              "desc": "Convert COBOL data files to and from JSON, from the author of JRecord."
+            }
           ]
         }
       ]
@@ -921,6 +930,11 @@
       "icon": "§",
       "blurb": "The language as defined, and as implemented.",
       "items": [
+        {
+          "name": "gcobol vs GnuCOBOL",
+          "url": "https://iladin.github.io/Awesome-COBOL/gcobol-vs-gnucobol.html",
+          "desc": "This list's detailed, sourced comparison of the two free COBOL compilers."
+        },
         {
           "name": "ISO/IEC 1989:2023",
           "url": "https://www.iso.org/standard/74527.html",

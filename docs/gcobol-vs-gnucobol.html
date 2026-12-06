@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gcobol vs GnuCOBOL</title>
+  <meta name="description" content="A detailed, sourced comparison of gcobol, the GCC COBOL front end, and GnuCOBOL: architecture, standards, dialects, platforms, features, tooling, licensing and maturity.">
+  <meta name="theme-color" content="#05090a">
+  <meta property="og:title" content="gcobol vs GnuCOBOL">
+  <meta property="og:description" content="The two free COBOL compilers compared side by side, with sources.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://iladin.github.io/Awesome-COBOL/gcobol-vs-gnucobol.html">
+  <meta property="og:image" content="https://iladin.github.io/Awesome-COBOL/assets/og.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="article">
+  <a class="skip" href="#content">Skip to the comparison</a>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="./" aria-label="Awesome COBOL home">
+      <span class="brand-mark" aria-hidden="true">▦</span><span>AWESOME<span class="dim">.CBL</span></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="./#catalog">Catalog</a>
+      <a href="#at-a-glance">At a glance</a>
+      <a href="#sources">Sources</a>
+      <a class="gh" href="https://github.com/iladin/Awesome-COBOL">GitHub</a>
+      <button id="theme" class="theme" type="button" aria-label="Switch theme" title="Switch between CRT and punch card themes">
+        <span class="t-crt">CRT</span><span class="t-card">CARD</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="content" class="doc">
+    <header class="doc-hero">
+      <p class="kicker">COMPARE gcobol WITH GnuCOBOL.</p>
+      <h1><span class="acc">gcobol</span> <span class="vs">vs</span> GnuCOBOL</h1>
+      <p class="lede">The two free COBOL compilers, side by side. gcobol is the COBOL front end that joined GCC in 2025. GnuCOBOL is the 20-plus-year-old project formerly known as OpenCOBOL. They share a GNU heritage but are built very differently, aim at different users, and are at very different stages of maturity.</p>
+      <p class="asof">Checked against the GCC 16.1 gcobol manual and GnuCOBOL 3.2, as of December 2026. Numbered markers like <a href="#s1">[1]</a> link to sources.</p>
+    </header>
+
+    <section class="tldr" aria-label="Summary">
+      <div class="pick">
+        <h2><span class="acc">Pick gcobol</span> if…</h2>
+        <ul>
+          <li>you want COBOL compiled like C or Fortran, straight to native code by GCC, with no C step in between;</li>
+          <li>you target 64-bit Linux on x86-64 or AArch64;</li>
+          <li>you are moving IBM Enterprise COBOL batch code and want ISO 2023 semantics with IBM syntax extensions;</li>
+          <li>you can live with a young compiler that still has gaps, and want to help shape it.</li>
+        </ul>
+      </div>
+      <div class="pick">
+        <h2>Pick <span class="acc2">GnuCOBOL</span> if…</h2>
+        <ul>
+          <li>you need something proven in production today, with packed decimal, Report Writer and SCREEN SECTION;</li>
+          <li>you need Windows, macOS, BSD, 32-bit or older Unix systems;</li>
+          <li>you need many dialects (19 of them) or embedded SQL preprocessors;</li>
+          <li>you want the larger ecosystem: IDEs, debuggers, Docker images, CI actions and books.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="at-a-glance">
+      <h2 class="h2">At a glance</h2>
+      <div class="tbl-wrap" tabindex="0" role="region" aria-label="Comparison table">
+      <table class="cmp">
+        <thead><tr><th scope="col">Aspect</th><th scope="col"><span class="acc">gcobol</span> (GCC)</th><th scope="col"><span class="acc2">GnuCOBOL</span></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">What it is</th><td>A language front end inside GCC, like gfortran or gnat. Contributed by COBOLworx. <a href="#s3">[3]</a> <a href="#s12">[12]</a></td><td>A standalone compiler, <code>cobc</code>, and runtime library, <code>libcob</code>. Formerly OpenCOBOL (2001), renamed in 2013. <a href="#s7">[7]</a> <a href="#s10">[10]</a></td></tr>
+          <tr><th scope="row">How it compiles</th><td>Native GCC front end. It parses COBOL and hands it to GCC's own optimizer and code generators, following "gcc conventions where applicable". <a href="#s1">[1]</a></td><td>Translates COBOL into C, then calls a C compiler and linker, usually GCC, though clang and Visual Studio also work. <a href="#s7">[7]</a> <a href="#s8">[8]</a></td></tr>
+          <tr><th scope="row">First release</th><td>GCC 15.1, April 2025. Now shipping in GCC 16. <a href="#s4">[4]</a> <a href="#s1">[1]</a></td><td>OpenCOBOL in 2001 (as GnuCOBOL since 2013). Latest release 3.2, 28 July 2023. <a href="#s8">[8]</a> <a href="#s10">[10]</a></td></tr>
+          <tr><th scope="row">Reference standard</th><td>ISO/IEC 1989:2023, with COBOL-85 compatibility. Object orientation not yet implemented. <a href="#s1">[1]</a> <a href="#s2">[2]</a></td><td>COBOL 85, 2002 and 2014 dialects, with selected COBOL 2023 behavior (for example LINE SEQUENTIAL in 3.2). <a href="#s8">[8]</a> <a href="#s9">[9]</a></td></tr>
+          <tr><th scope="row">NIST CCVS85 tests</th><td>"Passes much of" the suite, except obsolete parts. <a href="#s2">[2]</a></td><td>Over 9,740 tests passed, plus over 37,000 internal tests. <a href="#s7">[7]</a></td></tr>
+          <tr><th scope="row">Dialects</th><td>ISO by default, plus <code>-dialect ibm</code> (IBM COBOL 6.4), <code>mf</code> (Micro Focus) and <code>gnu</code> (GnuCOBOL emulation). <a href="#s1">[1]</a> <a href="#s6">[6]</a></td><td>19 dialects via <code>-std</code>, including IBM, MVS, Micro Focus, ACUCOBOL-GT, RM/COBOL, BS2000, GCOS and X/Open. <a href="#s7">[7]</a> <a href="#s9">[9]</a></td></tr>
+          <tr><th scope="row">Platforms</th><td>64-bit only. Tested on x86-64 and AArch64 Linux. Not expected to work on 32-bit systems. <a href="#s2">[2]</a> <a href="#s3">[3]</a></td><td>Linux, BSD, macOS, Windows, many proprietary Unixes and z/OS USS, on 32-bit and 64-bit systems, in ASCII or EBCDIC. <a href="#s7">[7]</a> <a href="#s9">[9]</a></td></tr>
+          <tr><th scope="row">Arithmetic</th><td>All computation uses 128-bit intermediate forms. <a href="#s1">[1]</a></td><td>Uses GMP for large decimal arithmetic, with native binary fast paths.</td></tr>
+          <tr><th scope="row">Packed decimal (COMP-3)</th><td>The 16.1 manual lists COMP-3 / PACKED-DECIMAL as "currently unimplemented". <a href="#s1">[1]</a></td><td>Supported.</td></tr>
+          <tr><th scope="row">Report Writer, SCREEN SECTION</th><td>Not implemented. <a href="#s1">[1]</a></td><td>Both supported. <a href="#s7">[7]</a></td></tr>
+          <tr><th scope="row">Intrinsic functions</th><td>All ISO 2023 intrinsic functions, plus a few others. <a href="#s1">[1]</a></td><td>The COBOL 2014 set plus many extensions.</td></tr>
+          <tr><th scope="row">EBCDIC</th><td><code>-fexec-charset=cp1140</code>, all or nothing for now. Default encoding is CP1252. <a href="#s1">[1]</a></td><td>Supported, including EBCDIC hosts and collating sequences. <a href="#s9">[9]</a></td></tr>
+          <tr><th scope="row">File I/O</th><td>Sequential, line sequential, relative and indexed. Not extensively tested, no VSAM emulation, and indexed and relative files are not compatible with other compilers. <a href="#s1">[1]</a></td><td>Sequential, line sequential, relative and indexed, through selectable file handlers.</td></tr>
+          <tr><th scope="row">Embedded SQL</th><td>No built-in preprocessor documented.</td><td>Third-party preprocessors for PostgreSQL, Firebird, ODBC and DB2, such as GixSQL and Open COBOL ESQL. <a href="#s7">[7]</a></td></tr>
+          <tr><th scope="row">Debugging</th><td>Standard GCC toolchain; the manual documents <code>GCOBOL_TRACE</code> execution tracing. <a href="#s1">[1]</a></td><td>Source-level debugging with GDB, improved in 3.2, plus coredump support and editor debuggers. <a href="#s8">[8]</a></td></tr>
+          <tr><th scope="row">Copybooks</th><td><code>-I</code> search paths, <code>-copyext</code>, plus <code>-preprocess</code> filters and <code>-E</code> to see CDF output. <a href="#s1">[1]</a></td><td><code>-I</code> search paths, copybook extensions and <code>-E</code> preprocess-only output.</td></tr>
+          <tr><th scope="row">License</th><td>GPL-3.0-or-later with the GCC Runtime Library Exception, like the rest of GCC.</td><td>Compiler under GPL-3.0-or-later. Runtime under LGPL, so linked programs can use any license. <a href="#s9">[9]</a></td></tr>
+          <tr><th scope="row">How to get it</th><td>Build GCC with <code>--enable-languages=cobol</code>, or install distro packages such as <code>gcobol</code> (Debian, Ubuntu) or <code>gcc16-cobol</code> (openSUSE).</td><td>Packages in nearly every Linux distro, Homebrew, MSYS2, prebuilt Windows binaries and Docker images.</td></tr>
+          <tr><th scope="row">Who backs it</th><td>COBOLworx, LLC, with the GCC project. <a href="#s3">[3]</a></td><td>A volunteer community under the GNU project, with contributions from companies like OCamlPro. <a href="#s7">[7]</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="h2">Architecture: one step or two</h2>
+      <div class="pipes">
+        <figure class="pipe">
+          <figcaption><span class="acc">gcobol</span></figcaption>
+          <ol><li>hello.cbl</li><li>gcobol front end</li><li>GCC optimizer</li><li>machine code + libgcobol</li></ol>
+        </figure>
+        <figure class="pipe">
+          <figcaption><span class="acc2">GnuCOBOL</span></figcaption>
+          <ol><li>hello.cbl</li><li>cobc</li><li>generated C</li><li>gcc / clang / MSVC</li><li>machine code + libcob</li></ol>
+        </figure>
+      </div>
+      <p>gcobol is a real GCC language front end. It sits next to the C, C++, Fortran, Ada, D, Go, Modula-2 and Rust front ends and shares their optimizer and back ends. Its manual says it "is a gcc compiler, and follows gcc conventions where applicable" <a href="#s1">[1]</a>. In practice that means familiar GCC flags, and a compiler that ships, versions and gets packaged with GCC itself.</p>
+      <p>GnuCOBOL takes the classic route: <code>cobc</code> translates COBOL into C and then runs a C compiler and linker <a href="#s7">[7]</a>. That extra step is what makes GnuCOBOL so portable. It runs anywhere there is a decent C compiler, from Windows with Visual Studio to z/OS UNIX System Services <a href="#s9">[9]</a>. The price is an extra compile stage, and generated C that the C compiler cannot always optimize as well as hand-written code.</p>
+    </section>
+
+    <section>
+      <h2 class="h2">Standards and conformance</h2>
+      <p>gcobol uses the newest standard, ISO/IEC 1989:2023, as its reference specification, and keeps compatibility with COBOL-85 <a href="#s1">[1]</a> <a href="#s2">[2]</a>. It implements all intrinsic functions from ISO 2023 <a href="#s1">[1]</a>. Object-oriented COBOL is not yet implemented, and the GCC 15 release notes say it "passes much of" the NIST CCVS85 suite, except the parts that are now obsolete <a href="#s2">[2]</a>.</p>
+      <p>GnuCOBOL implements most of COBOL 85, 2002 and 2014, and picks up 2023 behavior where it matters, such as the LINE SEQUENTIAL changes in 3.2 <a href="#s8">[8]</a>. It reports more than 9,740 NIST COBOL 85 tests passed, alongside over 37,000 of its own tests <a href="#s7">[7]</a>. Its developers do not claim any formal level of standards conformance <a href="#s10">[10]</a>, but in day-to-day terms it is the more complete and more tested of the two.</p>
+    </section>
+
+    <section>
+      <h2 class="h2">Dialects and mainframe compatibility</h2>
+      <p>Both compilers try to accept code written for other vendors. GnuCOBOL has the much longer list: its <code>-std</code> option offers 19 dialects, including IBM and MVS, Micro Focus, ACUCOBOL-GT, RM/COBOL, BS2000, X/Open and, since 3.2, GCOS <a href="#s7">[7]</a> <a href="#s8">[8]</a> <a href="#s9">[9]</a>.</p>
+      <p>gcobol has three: <code>-dialect ibm</code> for IBM COBOL 6.4 syntax, <code>mf</code> for Micro Focus, and <code>gnu</code> for GnuCOBOL syntax <a href="#s1">[1]</a>. The IBM mode is the focus. It adds things like <code>EJECT</code>, <code>LENGTH OF</code>, <code>PROCEDURE POINTER</code> and the IBM special registers such as <code>RETURN-CODE</code> and <code>TALLY</code> <a href="#s1">[1]</a>. The GCC release notes say it gives "special attention" to IBM syntax <a href="#s2">[2]</a>. Each extension has its own <code>-W</code> switch, so you can warn about or reject them one by one. The <code>gnu</code> dialect is still growing: a July 2026 GCC commit, for example, added <code>SET</code> of a numeric target "for GnuCOBOL emulation" <a href="#s6">[6]</a>.</p>
+      <p>For mainframe code, one gap stands out. The GCC 16.1 manual lists packed decimal (<code>COMP-3</code>, <code>PACKED-DECIMAL</code>) as "currently unimplemented", and EBCDIC support is all or nothing for now <a href="#s1">[1]</a>. Most IBM business programs use packed decimal heavily, so check this before planning a migration on gcobol.</p>
+    </section>
+
+    <section>
+      <h2 class="h2">Platforms</h2>
+      <p>gcobol is 64-bit only. The GCC 15 notes say it was tested on x86-64 and AArch64 and "is not expected to work on 32-bit systems", because it relies on native 128-bit computation <a href="#s2">[2]</a>. COBOLworx says the back end can produce code for Linux, Windows, macOS and IBM mainframes, but notes that "packaging" is "not done for all yet" <a href="#s3">[3]</a>. In practice, plan on 64-bit Linux.</p>
+      <p>GnuCOBOL runs on Linux, BSD, macOS, Windows and many proprietary Unixes <a href="#s7">[7]</a>, has a published build for z/OS UNIX System Services, and works on both ASCII and EBCDIC systems <a href="#s9">[9]</a>.</p>
+    </section>
+
+    <section>
+      <h2 class="h2">Features you might miss</h2>
+      <div class="feat">
+        <div>
+          <h3><span class="acc">gcobol</span> does not have yet</h3>
+          <ul>
+            <li>Packed decimal: <code>COMP-3</code> / <code>PACKED-DECIMAL</code> <a href="#s1">[1]</a></li>
+            <li>Report Writer and SCREEN SECTION <a href="#s1">[1]</a></li>
+            <li>Object-oriented COBOL <a href="#s2">[2]</a></li>
+            <li>VSAM-style file features, and indexed files that other compilers can read <a href="#s1">[1]</a></li>
+            <li>Mixed encodings through <code>USAGE</code> and <code>CODESET</code> <a href="#s1">[1]</a></li>
+            <li>Some CDF directives and some exception conditions <a href="#s1">[1]</a></li>
+            <li>32-bit targets <a href="#s2">[2]</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3><span class="acc2">GnuCOBOL</span> does not have</h3>
+          <ul>
+            <li>A native code generator: it always goes through C <a href="#s7">[7]</a></li>
+            <li>Full COBOL 2023 support, since it targets 2014 and earlier by default</li>
+            <li>A release since July 2023, though work continues on 3.x and 4.0 <a href="#s8">[8]</a> <a href="#s10">[10]</a></li>
+            <li>Full object-oriented COBOL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="h2">Performance</h2>
+      <p>There are no published, independent benchmarks of gcobol against GnuCOBOL yet, so treat any speed claim with care. In principle, gcobol's direct route through GCC's optimizer and its 128-bit arithmetic <a href="#s1">[1]</a> avoid the overhead of generated C. GnuCOBOL 3.2 brought "highly improved run-times for several statements, along with less memory usage" <a href="#s8">[8]</a>. One 2021 benchmark found GnuCOBOL much slower than IBM's commercial COBOL for Linux on an n-queens test (6.33 s against 0.37 s), which shows how much room any free compiler has to grow <a href="#s11">[11]</a>. If speed matters, compile your own workload with both and measure.</p>
+    </section>
+
+    <section>
+      <h2 class="h2">Tooling and ecosystem</h2>
+      <p>GnuCOBOL has more than two decades of tools around it. It has GDB source-level debugging <a href="#s8">[8]</a>, the SuperBOL VS Code extension and the gnucobol-debug and cobgdb debuggers, embedded SQL through GixSQL and Open COBOL ESQL, unit testing with GCBLUnit, Docker images, a GitHub Action, and a large FAQ and Programmer's Guide. Many of these are in the <a href="./#catalog">catalog</a>.</p>
+      <p>gcobol inherits the GCC toolchain: the same build system, distro packaging, binutils and debuggers. Its manual documents COBOL-specific options such as <code>-preprocess</code> filters, <code>-E</code> for preprocessed output and a <code>GCOBOL_TRACE</code> execution trace <a href="#s1">[1]</a>. Editor support comes from the general COBOL extensions, such as Che4z COBOL Language Support or vscode_cobol, rather than gcobol-specific tools.</p>
+    </section>
+
+    <section>
+      <h2 class="h2">Where gcobol is heading</h2>
+      <p>The gcobol maintainers' October 2025 plan for GCC 16 lists four areas <a href="#s5">[5]</a>:</p>
+      <ol class="plan">
+        <li><b>National character support:</b> single-byte encodings first, then UTF-16, then comparison.</li>
+        <li><b>Messages and dialect options:</b> a revamp so each extension can be turned on or off one at a time.</li>
+        <li><b>XML parsing:</b> IBM's XML PARSE extension, built on libxml2.</li>
+        <li><b>Runtime compatibility:</b> POSIX and vendor library functions, including a GnuCOBOL compatibility layer.</li>
+      </ol>
+      <p>The GCC 16 release notes have no COBOL section, so how much of this shipped in 16.1 is best checked in the 16.1 manual <a href="#s1">[1]</a> and the commit log <a href="#s6">[6]</a>.</p>
+    </section>
+
+    <section>
+      <h2 class="h2">Try both</h2>
+      <div class="pipes">
+<pre class="code"><code><span class="ln"># gcobol (GCC 15 or later)</span>
+gcobol -o hello hello.cbl
+./hello
+
+<span class="ln"># IBM syntax, fixed format</span>
+gcobol -dialect ibm -ffixed-form \
+       -o prog prog.cbl</code></pre>
+<pre class="code"><code><span class="ln"># GnuCOBOL</span>
+cobc -x hello.cbl
+./hello
+
+<span class="ln"># IBM dialect, free format</span>
+cobc -x -std=ibm -free prog.cbl</code></pre>
+      </div>
+    </section>
+
+    <section id="sources" class="sources">
+      <h2 class="h2">Sources</h2>
+      <ol>
+        <li id="s1"><a href="https://gcc.gnu.org/onlinedocs/gcc-16.1.0/gcobol/gcobol.html">gcobol manual, GCC 16.1.0</a> (GNU Project)</li>
+        <li id="s2"><a href="https://gcc.gnu.org/gcc-15/changes.html">GCC 15 Release Series: Changes, COBOL section</a> (GNU Project)</li>
+        <li id="s3"><a href="https://www.cobolworx.com/gcc-cobol">GCC COBOL</a> (COBOLworx)</li>
+        <li id="s4"><a href="https://www.phoronix.com/news/GCC-15.1-Released">GCC 15.1 Released With COBOL Compiler</a> (Phoronix, April 2025)</li>
+        <li id="s5"><a href="https://www.mail-archive.com/gcc@gcc.gnu.org/msg105963.html">plans for gcobol 16</a> (gcc mailing list, October 2025)</li>
+        <li id="s6"><a href="https://gcc.gnu.org/pipermail/gcc-cvs/2026-July/458952.html">cobol: Support SET of NUMERIC type for GnuCOBOL emulation</a> (gcc-cvs, July 2026)</li>
+        <li id="s7"><a href="https://gnucobol.sourceforge.io/">GnuCOBOL home page</a> (GNU Project)</li>
+        <li id="s8"><a href="https://lists.gnu.org/archive/html/info-gnu/2023-07/msg00007.html">GnuCOBOL 3.2 released</a> (info-gnu, July 2023)</li>
+        <li id="s9"><a href="https://gnucobol.sourceforge.io/further-information.html">GnuCOBOL Features &amp; History</a> (GNU Project)</li>
+        <li id="s10"><a href="https://en.wikipedia.org/wiki/GnuCOBOL">GnuCOBOL</a> (Wikipedia)</li>
+        <li id="s11"><a href="https://klm.prose.sh/blog-2021-10-05-comparing-gnucobol-to-ibm-cobol">Comparing GnuCOBOL to IBM COBOL</a> (Elmar Klausmeier, 2021)</li>
+        <li id="s12"><a href="https://www.phoronix.com/news/GCC-15-Merges-COBOL">COBOL Language Frontend Merged For GCC 15</a> (Phoronix, March 2025)</li>
+      </ol>
+      <p class="note">Rows without a marker describe well-known behavior that the linked pages do not spell out, such as GCC's runtime license exception and GnuCOBOL's use of GMP. Spotted something out of date? <a href="https://github.com/iladin/Awesome-COBOL/issues">Open an issue</a>.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="stop">STOP RUN.</p>
+    <p><a href="./">Back to the Awesome COBOL catalog</a>. Released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</p>
+  </footer>
+
+  <script>
+    document.getElementById("theme").addEventListener("click", function () {
+      var root = document.documentElement;
+      var next = root.dataset.theme === "light" ? "dark" : "light";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>169 resources across 16 categories.</sub>
+<sub>171 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -48,6 +48,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 ### Open Source
 
 - [GnuCOBOL](https://gnucobol.sourceforge.io/) - The free, mature COBOL compiler (formerly OpenCOBOL) that translates COBOL to C and builds with your system C compiler.
+- [gcobol (GCC COBOL)](https://gcc.gnu.org/onlinedocs/gcobol/gcobol.html) - The COBOL front end in GCC since 15.1, compiling ISO 2023 COBOL with IBM and Micro Focus extensions straight to native code on 64-bit Linux.
 - [GnuCOBOL on SourceForge](https://sourceforge.net/projects/gnucobol/) - Official releases, source tarballs, bug tracker and discussion forums for GnuCOBOL.
 - [OCamlPro/gnucobol](https://github.com/OCamlPro/gnucobol) - GitHub mirror of the GnuCOBOL SourceForge repository, handy for browsing, forking and CI.
 - [opensource COBOL 4J](https://github.com/opensourcecobol/opensourcecobol4j) - Compiler that translates COBOL to Java so programs run on any JVM.
@@ -297,6 +298,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 
 *The language as defined, and as implemented.*
 
+- [gcobol vs GnuCOBOL](https://iladin.github.io/Awesome-COBOL/gcobol-vs-gnucobol.html) - This list's detailed, sourced comparison of the two free COBOL compilers.
 - [ISO/IEC 1989:2023](https://www.iso.org/standard/74527.html) - The current international COBOL standard.
 - [Enterprise COBOL for z/OS documentation](https://www.ibm.com/support/pages/enterprise-cobol-zos-documentation-library) - IBM's language reference, programming guide and migration guide for every release.
 - [Rocket Visual COBOL documentation](https://www.microfocus.com/documentation/visual-cobol/) - Language reference and product docs for Visual COBOL.
