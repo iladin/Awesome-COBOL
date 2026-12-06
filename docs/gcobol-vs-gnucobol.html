@@ -60,7 +60,7 @@
       <div class="pick">
         <h2>Pick <span class="acc2">GnuCOBOL</span> if…</h2>
         <ul>
-          <li>you need something proven in production today, with packed decimal, Report Writer and SCREEN SECTION;</li>
+          <li>you need something proven in production today, with Report Writer and SCREEN SECTION;</li>
           <li>you need Windows, macOS, BSD, 32-bit or older Unix systems;</li>
           <li>you need many dialects (19 of them) or embedded SQL preprocessors;</li>
           <li>you want the larger ecosystem: IDEs, debuggers, Docker images, CI actions and books.</li>
@@ -82,13 +82,13 @@
           <tr><th scope="row">Dialects</th><td>ISO by default, plus <code>-dialect ibm</code> (IBM COBOL 6.4), <code>mf</code> (Micro Focus) and <code>gnu</code> (GnuCOBOL emulation). <a href="#s1">[1]</a> <a href="#s6">[6]</a></td><td>19 dialects via <code>-std</code>, including IBM, MVS, Micro Focus, ACUCOBOL-GT, RM/COBOL, BS2000, GCOS and X/Open. <a href="#s7">[7]</a> <a href="#s9">[9]</a></td></tr>
           <tr><th scope="row">Platforms</th><td>64-bit only. Tested on x86-64 and AArch64 Linux. Not expected to work on 32-bit systems. <a href="#s2">[2]</a> <a href="#s3">[3]</a></td><td>Linux, BSD, macOS, Windows, many proprietary Unixes and z/OS USS, on 32-bit and 64-bit systems, in ASCII or EBCDIC. <a href="#s7">[7]</a> <a href="#s9">[9]</a></td></tr>
           <tr><th scope="row">Arithmetic</th><td>All computation uses 128-bit intermediate forms. <a href="#s1">[1]</a></td><td>Uses GMP for large decimal arithmetic, with native binary fast paths.</td></tr>
-          <tr><th scope="row">Packed decimal (COMP-3)</th><td>The 16.1 manual lists COMP-3 / PACKED-DECIMAL as "currently unimplemented". <a href="#s1">[1]</a></td><td>Supported.</td></tr>
+          <tr><th scope="row">Packed decimal (COMP-3)</th><td>Supported, with its own tests and ongoing speed work. One line in the manual still calls it "currently unimplemented", but that line is out of date. <a href="#s13">[13]</a> <a href="#s14">[14]</a></td><td>Supported.</td></tr>
           <tr><th scope="row">Report Writer, SCREEN SECTION</th><td>Not implemented. <a href="#s1">[1]</a></td><td>Both supported. <a href="#s7">[7]</a></td></tr>
           <tr><th scope="row">Intrinsic functions</th><td>All ISO 2023 intrinsic functions, plus a few others. <a href="#s1">[1]</a></td><td>The COBOL 2014 set plus many extensions.</td></tr>
           <tr><th scope="row">EBCDIC</th><td><code>-fexec-charset=cp1140</code>, all or nothing for now. Default encoding is CP1252. <a href="#s1">[1]</a></td><td>Supported, including EBCDIC hosts and collating sequences. <a href="#s9">[9]</a></td></tr>
           <tr><th scope="row">File I/O</th><td>Sequential, line sequential, relative and indexed. Not extensively tested, no VSAM emulation, and indexed and relative files are not compatible with other compilers. <a href="#s1">[1]</a></td><td>Sequential, line sequential, relative and indexed, through selectable file handlers.</td></tr>
           <tr><th scope="row">Embedded SQL</th><td>No built-in preprocessor documented.</td><td>Third-party preprocessors for PostgreSQL, Firebird, ODBC and DB2, such as GixSQL and Open COBOL ESQL. <a href="#s7">[7]</a></td></tr>
-          <tr><th scope="row">Debugging</th><td>Standard GCC toolchain; the manual documents <code>GCOBOL_TRACE</code> execution tracing. <a href="#s1">[1]</a></td><td>Source-level debugging with GDB, improved in 3.2, plus coredump support and editor debuggers. <a href="#s8">[8]</a></td></tr>
+          <tr><th scope="row">Debugging</th><td>GDB-COBOL, a GDB build from COBOLworx with COBOL source debugging, plus <code>GCOBOL_TRACE</code> execution tracing. <a href="#s1">[1]</a> <a href="#s15">[15]</a></td><td>Source-level debugging with GDB, improved in 3.2, plus coredump support and editor debuggers. <a href="#s8">[8]</a></td></tr>
           <tr><th scope="row">Copybooks</th><td><code>-I</code> search paths, <code>-copyext</code>, plus <code>-preprocess</code> filters and <code>-E</code> to see CDF output. <a href="#s1">[1]</a></td><td><code>-I</code> search paths, copybook extensions and <code>-E</code> preprocess-only output.</td></tr>
           <tr><th scope="row">License</th><td>GPL-3.0-or-later with the GCC Runtime Library Exception, like the rest of GCC.</td><td>Compiler under GPL-3.0-or-later. Runtime under LGPL, so linked programs can use any license. <a href="#s9">[9]</a></td></tr>
           <tr><th scope="row">How to get it</th><td>Build GCC with <code>--enable-languages=cobol</code>, or install distro packages such as <code>gcobol</code> (Debian, Ubuntu) or <code>gcc16-cobol</code> (openSUSE).</td><td>Packages in nearly every Linux distro, Homebrew, MSYS2, prebuilt Windows binaries and Docker images.</td></tr>
@@ -124,7 +124,7 @@
       <h2 class="h2">Dialects and mainframe compatibility</h2>
       <p>Both compilers try to accept code written for other vendors. GnuCOBOL has the much longer list: its <code>-std</code> option offers 19 dialects, including IBM and MVS, Micro Focus, ACUCOBOL-GT, RM/COBOL, BS2000, X/Open and, since 3.2, GCOS <a href="#s7">[7]</a> <a href="#s8">[8]</a> <a href="#s9">[9]</a>.</p>
       <p>gcobol has three: <code>-dialect ibm</code> for IBM COBOL 6.4 syntax, <code>mf</code> for Micro Focus, and <code>gnu</code> for GnuCOBOL syntax <a href="#s1">[1]</a>. The IBM mode is the focus. It adds things like <code>EJECT</code>, <code>LENGTH OF</code>, <code>PROCEDURE POINTER</code> and the IBM special registers such as <code>RETURN-CODE</code> and <code>TALLY</code> <a href="#s1">[1]</a>. The GCC release notes say it gives "special attention" to IBM syntax <a href="#s2">[2]</a>. Each extension has its own <code>-W</code> switch, so you can warn about or reject them one by one. The <code>gnu</code> dialect is still growing: a July 2026 GCC commit, for example, added <code>SET</code> of a numeric target "for GnuCOBOL emulation" <a href="#s6">[6]</a>.</p>
-      <p>For mainframe code, one gap stands out. The GCC 16.1 manual lists packed decimal (<code>COMP-3</code>, <code>PACKED-DECIMAL</code>) as "currently unimplemented", and EBCDIC support is all or nothing for now <a href="#s1">[1]</a>. Most IBM business programs use packed decimal heavily, so check this before planning a migration on gcobol.</p>
+      <p>For mainframe code, packed decimal (<code>COMP-3</code>) matters most, and gcobol does support it. GCC's test suite has a set of PACKED-DECIMAL tests, added in March 2025 before the first release, and later commits made packed-decimal conversions and moves faster <a href="#s13">[13]</a> <a href="#s14">[14]</a>. One line in the manual's USAGE list still says "currently unimplemented", and that line is out of date <a href="#s1">[1]</a>. The real gaps for mainframe code are EBCDIC, which is all or nothing for now, and the lack of VSAM emulation <a href="#s1">[1]</a>.</p>
     </section>
 
     <section>
@@ -139,7 +139,6 @@
         <div>
           <h3><span class="acc">gcobol</span> does not have yet</h3>
           <ul>
-            <li>Packed decimal: <code>COMP-3</code> / <code>PACKED-DECIMAL</code> <a href="#s1">[1]</a></li>
             <li>Report Writer and SCREEN SECTION <a href="#s1">[1]</a></li>
             <li>Object-oriented COBOL <a href="#s2">[2]</a></li>
             <li>VSAM-style file features, and indexed files that other compilers can read <a href="#s1">[1]</a></li>
@@ -168,7 +167,7 @@
     <section>
       <h2 class="h2">Tooling and ecosystem</h2>
       <p>GnuCOBOL has more than two decades of tools around it. It has GDB source-level debugging <a href="#s8">[8]</a>, the SuperBOL VS Code extension and the gnucobol-debug and cobgdb debuggers, embedded SQL through GixSQL and Open COBOL ESQL, unit testing with GCBLUnit, Docker images, a GitHub Action, and a large FAQ and Programmer's Guide. Many of these are in the <a href="./#catalog">catalog</a>.</p>
-      <p>gcobol inherits the GCC toolchain: the same build system, distro packaging, binutils and debuggers. Its manual documents COBOL-specific options such as <code>-preprocess</code> filters, <code>-E</code> for preprocessed output and a <code>GCOBOL_TRACE</code> execution trace <a href="#s1">[1]</a>. Editor support comes from the general COBOL extensions, such as Che4z COBOL Language Support or vscode_cobol, rather than gcobol-specific tools.</p>
+      <p>gcobol inherits the GCC toolchain: the same build system, distro packaging and binutils. COBOLworx publishes GDB-COBOL, a GDB with COBOL source debugging, and gcobol RPM and DEB packages <a href="#s15">[15]</a>. Its manual documents COBOL-specific options such as <code>-preprocess</code> filters, <code>-E</code> for preprocessed output and a <code>GCOBOL_TRACE</code> execution trace <a href="#s1">[1]</a>. Editor support comes from the general COBOL extensions, such as Che4z COBOL Language Support or vscode_cobol, rather than gcobol-specific tools.</p>
     </section>
 
     <section>
@@ -217,6 +216,9 @@ cobc -x -std=ibm -free prog.cbl</code></pre>
         <li id="s10"><a href="https://en.wikipedia.org/wiki/GnuCOBOL">GnuCOBOL</a> (Wikipedia)</li>
         <li id="s11"><a href="https://klm.prose.sh/blog-2021-10-05-comparing-gnucobol-to-ibm-cobol">Comparing GnuCOBOL to IBM COBOL</a> (Elmar Klausmeier, 2021)</li>
         <li id="s12"><a href="https://www.phoronix.com/news/GCC-15-Merges-COBOL">COBOL Language Frontend Merged For GCC 15</a> (Phoronix, March 2025)</li>
+        <li id="s13"><a href="https://github.com/gcc-mirror/gcc/tree/master/gcc/testsuite/cobol.dg/group2">GCC COBOL test suite</a>, including the PACKED-DECIMAL tests (GCC source mirror)</li>
+        <li id="s14"><a href="https://github.com/gcc-mirror/gcc/commit/1d76ad29a1">cobol: Increase the speed of COMP-3 to COMP-3 moves</a> (GCC commit, June 2026)</li>
+        <li id="s15"><a href="https://www.cobolworx.com/">COBOLworx</a> news on GDB-COBOL and gcobol packages (October and November 2026)</li>
       </ol>
       <p class="note">Rows without a marker describe well-known behavior that the linked pages do not spell out, such as GCC's runtime license exception and GnuCOBOL's use of GMP. Spotted something out of date? <a href="https://github.com/iladin/Awesome-COBOL/issues">Open an issue</a>.</p>
     </section>
