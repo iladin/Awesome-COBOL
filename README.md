@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>171 resources across 16 categories.</sub>
+<sub>176 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -56,6 +56,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Cobweb](https://github.com/cloudflare/cobweb) - COBOL to WebAssembly compiler from Cloudflare, built on GnuCOBOL and Emscripten.
 - [Otterkit](https://github.com/otterkit/otterkit-cobol) - Standard COBOL 2023 compiler for 64-bit environments targeting .NET (archived).
 - [CobolScript](https://github.com/ajlopez/CobolScript) - Experimental COBOL compiler to JavaScript.
+- [Ferrobol](https://github.com/iladin/ferrobol) - A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime.
 
 ### Commercial
 
@@ -132,6 +133,8 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Robot Framework Mainframe 3270 Library](https://github.com/MarketSquare/Robot-Framework-Mainframe-3270-Library) - Drive 3270 terminal screens from Robot Framework tests.
 - [tnz](https://github.com/IBM/tnz) - IBM's Python TN3270 library for scripting and automating mainframe screens.
 - [unit-testing-cobol](https://github.com/xpmatteo/unit-testing-cobol) - Learning COBOL by practicing test-driven development.
+- [cobsmith](https://github.com/iladin/cobsmith) - A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers.
+- [crustsmith](https://github.com/iladin/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
 
 ## Data and Interoperability
 
@@ -265,6 +268,8 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [TicTacTOBOL](https://github.com/ShaunLawrie/TicTacTOBOL) - Tic-tac-toe in COBOL, written for learning.
 - [LDPL](https://github.com/Lartu/ldpl) - A COBOL-inspired language that compiles to C++.
 - [GIBSON](https://github.com/kmilne40/GIBSON) - Simulated z/OS mainframe for learning and security practice.
+- [COBOLC](https://github.com/iladin/cobolc) - A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly.
+- [couple-relay](https://github.com/iladin/couple-relay) - An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other.
 
 ## Courses and Tutorials
 
