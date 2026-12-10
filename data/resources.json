@@ -53,6 +53,11 @@
               "name": "CobolScript",
               "url": "https://github.com/ajlopez/CobolScript",
               "desc": "Experimental COBOL compiler to JavaScript."
+            },
+            {
+              "name": "Ferrobol",
+              "url": "https://github.com/iladin/ferrobol",
+              "desc": "A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime."
             }
           ]
         },
@@ -329,6 +334,16 @@
           "name": "unit-testing-cobol",
           "url": "https://github.com/xpmatteo/unit-testing-cobol",
           "desc": "Learning COBOL by practicing test-driven development."
+        },
+        {
+          "name": "cobsmith",
+          "url": "https://github.com/iladin/cobsmith",
+          "desc": "A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers."
+        },
+        {
+          "name": "crustsmith",
+          "url": "https://github.com/iladin/crustsmith",
+          "desc": "A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers."
         }
       ]
     },
@@ -815,6 +830,16 @@
           "name": "GIBSON",
           "url": "https://github.com/kmilne40/GIBSON",
           "desc": "Simulated z/OS mainframe for learning and security practice."
+        },
+        {
+          "name": "COBOLC",
+          "url": "https://github.com/iladin/cobolc",
+          "desc": "A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly."
+        },
+        {
+          "name": "couple-relay",
+          "url": "https://github.com/iladin/couple-relay",
+          "desc": "An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other."
         }
       ]
     },
