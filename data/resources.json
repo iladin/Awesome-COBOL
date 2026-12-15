@@ -344,6 +344,11 @@
           "name": "crustsmith",
           "url": "https://github.com/iladin/crustsmith",
           "desc": "A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers."
+        },
+        {
+          "name": "COBOL Bench",
+          "url": "https://github.com/iladin/cobol-bench",
+          "desc": "Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site."
         }
       ]
     },
