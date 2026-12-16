@@ -224,6 +224,11 @@
               "name": "go-pic",
               "url": "https://github.com/foundatn-io/go-pic",
               "desc": "Parses COBOL PIC clauses and generates Go structs."
+            },
+            {
+              "name": "cobfront",
+              "url": "https://github.com/iladin/cobfront",
+              "desc": "A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON."
             }
           ]
         },

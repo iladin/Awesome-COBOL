@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>177 resources across 16 categories.</sub>
+<sub>178 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -102,6 +102,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [tree-sitter-cobol](https://github.com/yutaro-sakamoto/tree-sitter-cobol) - Tree-sitter grammar for COBOL, for fast editor highlighting and code navigation.
 - [tree-sitter-cobol-enterprise](https://github.com/Spantree/tree-sitter-cobol-enterprise) - Tree-sitter grammar for IBM Enterprise COBOL including EXEC CICS and EXEC SQL.
 - [go-pic](https://github.com/foundatn-io/go-pic) - Parses COBOL PIC clauses and generates Go structs.
+- [cobfront](https://github.com/iladin/cobfront) - A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON.
 
 ### Debuggers
 
