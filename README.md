@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>177 resources across 16 categories.</sub>
+<sub>178 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -136,6 +136,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [unit-testing-cobol](https://github.com/xpmatteo/unit-testing-cobol) - Learning COBOL by practicing test-driven development.
 - [cobsmith](https://github.com/iladin/cobsmith) - A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers.
 - [crustsmith](https://github.com/iladin/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
+- [cutlass](https://github.com/iladin/cutlass) - Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI.
 
 ## Data and Interoperability
 

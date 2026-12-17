@@ -349,6 +349,11 @@
           "name": "crustsmith",
           "url": "https://github.com/iladin/crustsmith",
           "desc": "A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers."
+        },
+        {
+          "name": "cutlass",
+          "url": "https://github.com/iladin/cutlass",
+          "desc": "Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI."
         }
       ]
     },
