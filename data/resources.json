@@ -224,6 +224,11 @@
               "name": "go-pic",
               "url": "https://github.com/foundatn-io/go-pic",
               "desc": "Parses COBOL PIC clauses and generates Go structs."
+            },
+            {
+              "name": "cobfront",
+              "url": "https://github.com/iladin/cobfront",
+              "desc": "A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON."
             }
           ]
         },
@@ -349,6 +354,11 @@
           "name": "COBOL Bench",
           "url": "https://github.com/iladin/cobol-bench",
           "desc": "Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site."
+        },
+        {
+          "name": "cutlass",
+          "url": "https://github.com/iladin/cutlass",
+          "desc": "Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI."
         }
       ]
     },

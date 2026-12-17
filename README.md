@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>177 resources across 16 categories.</sub>
+<sub>179 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -102,6 +102,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [tree-sitter-cobol](https://github.com/yutaro-sakamoto/tree-sitter-cobol) - Tree-sitter grammar for COBOL, for fast editor highlighting and code navigation.
 - [tree-sitter-cobol-enterprise](https://github.com/Spantree/tree-sitter-cobol-enterprise) - Tree-sitter grammar for IBM Enterprise COBOL including EXEC CICS and EXEC SQL.
 - [go-pic](https://github.com/foundatn-io/go-pic) - Parses COBOL PIC clauses and generates Go structs.
+- [cobfront](https://github.com/iladin/cobfront) - A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON.
 
 ### Debuggers
 
@@ -136,6 +137,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [cobsmith](https://github.com/iladin/cobsmith) - A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers.
 - [crustsmith](https://github.com/iladin/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
 - [COBOL Bench](https://github.com/iladin/cobol-bench) - Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site.
+- [cutlass](https://github.com/iladin/cutlass) - Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI.
 
 ## Data and Interoperability
 
