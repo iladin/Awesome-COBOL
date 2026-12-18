@@ -58,6 +58,11 @@
               "name": "Ferrobol",
               "url": "https://github.com/iladin/ferrobol",
               "desc": "A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime."
+            },
+            {
+              "name": "ourobol",
+              "url": "https://github.com/iladin/ourobol",
+              "desc": "A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output."
             }
           ]
         },

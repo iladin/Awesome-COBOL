@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>179 resources across 16 categories.</sub>
+<sub>180 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -57,6 +57,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Otterkit](https://github.com/otterkit/otterkit-cobol) - Standard COBOL 2023 compiler for 64-bit environments targeting .NET (archived).
 - [CobolScript](https://github.com/ajlopez/CobolScript) - Experimental COBOL compiler to JavaScript.
 - [Ferrobol](https://github.com/iladin/ferrobol) - A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime.
+- [ourobol](https://github.com/iladin/ourobol) - A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output.
 
 ### Commercial
 
