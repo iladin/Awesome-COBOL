@@ -56,13 +56,28 @@
             },
             {
               "name": "Ferrobol",
-              "url": "https://github.com/iladin/ferrobol",
+              "url": "https://github.com/cobolverse/ferrobol",
               "desc": "A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime."
             },
             {
               "name": "ourobol",
-              "url": "https://github.com/iladin/ourobol",
+              "url": "https://github.com/cobolverse/ourobol",
               "desc": "A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output."
+            },
+            {
+              "name": "cobol2rust",
+              "url": "https://github.com/cobolverse/cobol2rust",
+              "desc": "A COBOL-to-Rust transpiler in one dependency-free Python file, with a feature audit checked against GnuCOBOL and a browser playground."
+            },
+            {
+              "name": "cobgl",
+              "url": "https://github.com/cobolverse/cobgl",
+              "desc": "A COBOL compiler whose OBJECT-COMPUTER is the GPU."
+            },
+            {
+              "name": "COBOL++ (cobolpp)",
+              "url": "https://github.com/cobolverse/cobolpp",
+              "desc": "Goroutines, channels and pattern matching for COBOL, translated to plain COBOL."
             }
           ]
         },
@@ -113,6 +128,11 @@
               "name": "oc-dockerfile",
               "url": "https://github.com/opensourcecobol/oc-dockerfile",
               "desc": "Development environment with opensource COBOL and Open COBOL ESQL."
+            },
+            {
+              "name": "gcobol-docker",
+              "url": "https://github.com/cobolverse/gcobol-docker",
+              "desc": "A container image with GCC and its COBOL front end, gcobol."
             }
           ]
         }
@@ -183,6 +203,11 @@
           "name": "cobol-mode",
           "url": "https://github.com/emacsmirror/cobol-mode",
           "desc": "Emacs major mode for editing COBOL."
+        },
+        {
+          "name": "cobls",
+          "url": "https://github.com/cobolverse/cobls",
+          "desc": "A language server for COBOL, for any editor that speaks LSP."
         }
       ]
     },
@@ -232,7 +257,7 @@
             },
             {
               "name": "cobfront",
-              "url": "https://github.com/iladin/cobfront",
+              "url": "https://github.com/cobolverse/cobfront",
               "desc": "A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON."
             }
           ]
@@ -254,6 +279,11 @@
               "name": "Debugger for Mainframe",
               "url": "https://github.com/BroadcomMFD/debugger-for-mainframe",
               "desc": "VS Code front end for InterTest for CICS and batch."
+            },
+            {
+              "name": "cobrewind",
+              "url": "https://github.com/cobolverse/cobrewind",
+              "desc": "A time-travel debugger for COBOL that can step backward."
             }
           ]
         },
@@ -279,6 +309,16 @@
               "name": "Semgrep rules (akabe1)",
               "url": "https://github.com/akabe1/akabe1-semgrep-rules",
               "desc": "Semgrep rule collection that includes COBOL vulnerability checks."
+            },
+            {
+              "name": "cobredef",
+              "url": "https://github.com/cobolverse/cobredef",
+              "desc": "A static checker that catches a number read through the wrong REDEFINES view."
+            },
+            {
+              "name": "cobprune",
+              "url": "https://github.com/cobolverse/cobprune",
+              "desc": "Removes unused data items from COBOL programs without changing the record layout."
             }
           ]
         },
@@ -289,6 +329,16 @@
               "name": "COBOLget",
               "url": "https://github.com/OlegKunitsyn/cobolget",
               "desc": "Package manager for GnuCOBOL libraries."
+            },
+            {
+              "name": "cobpkg",
+              "url": "https://github.com/cobolverse/cobpkg",
+              "desc": "A Cargo-style package manager for COBOL."
+            },
+            {
+              "name": "cobstd",
+              "url": "https://github.com/cobolverse/cobstd",
+              "desc": "A standard library for COBOL written in COBOL."
             }
           ]
         }
@@ -347,23 +397,43 @@
         },
         {
           "name": "cobsmith",
-          "url": "https://github.com/iladin/cobsmith",
+          "url": "https://github.com/cobolverse/cobsmith",
           "desc": "A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers."
         },
         {
           "name": "crustsmith",
-          "url": "https://github.com/iladin/crustsmith",
+          "url": "https://github.com/cobolverse/crustsmith",
           "desc": "A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers."
         },
         {
           "name": "COBOL Bench",
-          "url": "https://github.com/iladin/cobol-bench",
+          "url": "https://github.com/cobolverse/cobol-bench",
           "desc": "Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site."
         },
         {
           "name": "cutlass",
-          "url": "https://github.com/iladin/cutlass",
+          "url": "https://github.com/cobolverse/cutlass",
           "desc": "Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI."
+        },
+        {
+          "name": "cobcov",
+          "url": "https://github.com/cobolverse/cobcov",
+          "desc": "Code coverage for COBOL programs, down to branches."
+        },
+        {
+          "name": "cobreduce",
+          "url": "https://github.com/cobolverse/cobreduce",
+          "desc": "A C-Reduce-style test case reducer for COBOL: shrinks a failing program to a minimal repro."
+        },
+        {
+          "name": "cobol-in-the-wild",
+          "url": "https://github.com/cobolverse/cobol-in-the-wild",
+          "desc": "Real-world COBOL programs run through several compilers and compared."
+        },
+        {
+          "name": "punchcard",
+          "url": "https://github.com/cobolverse/punchcard",
+          "desc": "Run COBOL as GitHub Actions steps."
         }
       ]
     },
@@ -475,6 +545,11 @@
           "name": "Open COBOL ESQL 4J",
           "url": "https://github.com/opensourcecobol/Open-COBOL-ESQL-4j",
           "desc": "Embedded SQL for opensource COBOL 4J and PostgreSQL (archived)."
+        },
+        {
+          "name": "kafkafh",
+          "url": "https://github.com/cobolverse/kafkafh",
+          "desc": "Kafka topics read and written as COBOL sequential files."
         }
       ]
     },
@@ -853,13 +928,18 @@
         },
         {
           "name": "COBOLC",
-          "url": "https://github.com/iladin/cobolc",
+          "url": "https://github.com/cobolverse/cobolc",
           "desc": "A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly."
         },
         {
           "name": "couple-relay",
-          "url": "https://github.com/iladin/couple-relay",
+          "url": "https://github.com/cobolverse/couple-relay",
           "desc": "An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other."
+        },
+        {
+          "name": "cobweb",
+          "url": "https://github.com/cobolverse/cobweb",
+          "desc": "A COBOL playground styled as a 1960s machine room."
         }
       ]
     },
