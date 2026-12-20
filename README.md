@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>181 resources across 16 categories.</sub>
+<sub>196 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -59,6 +59,8 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Ferrobol](https://github.com/cobolverse/ferrobol) - A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime.
 - [ourobol](https://github.com/cobolverse/ourobol) - A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output.
 - [cobol2rust](https://github.com/cobolverse/cobol2rust) - A COBOL-to-Rust transpiler in one dependency-free Python file, with a feature audit checked against GnuCOBOL and a browser playground.
+- [cobgl](https://github.com/cobolverse/cobgl) - A COBOL compiler whose OBJECT-COMPUTER is the GPU.
+- [COBOL++ (cobolpp)](https://github.com/cobolverse/cobolpp) - Goroutines, channels and pattern matching for COBOL, translated to plain COBOL.
 
 ### Commercial
 
@@ -73,6 +75,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [gnucobol-docker](https://github.com/OlegKunitsyn/gnucobol-docker) - Docker image with GnuCOBOL ready to compile.
 - [docker-gnucobol](https://github.com/morecobol/docker-gnucobol) - Docker container with GnuCOBOL prebuilt.
 - [oc-dockerfile](https://github.com/opensourcecobol/oc-dockerfile) - Development environment with opensource COBOL and Open COBOL ESQL.
+- [gcobol-docker](https://github.com/cobolverse/gcobol-docker) - A container image with GCC and its COBOL front end, gcobol.
 
 ## IDEs and Editors
 
@@ -90,6 +93,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Gix-IDE](https://github.com/mridoni/gix) - IDE for GnuCOBOL with a native debugger, ESQL and REST services.
 - [COBOL.vim](https://github.com/Jorenar/COBOL.vim) - Modern COBOL syntax, indent and filetype support for Vim.
 - [cobol-mode](https://github.com/emacsmirror/cobol-mode) - Emacs major mode for editing COBOL.
+- [cobls](https://github.com/cobolverse/cobls) - A language server for COBOL, for any editor that speaks LSP.
 
 ## Language Tooling
 
@@ -111,6 +115,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [gnucobol-debug](https://github.com/OlegKunitsyn/gnucobol-debug) - VS Code debugger for GnuCOBOL programs.
 - [cobgdb](https://github.com/marcsosduma/cobgdb) - Full-screen terminal debugger for GnuCOBOL on Linux and Windows.
 - [Debugger for Mainframe](https://github.com/BroadcomMFD/debugger-for-mainframe) - VS Code front end for InterTest for CICS and batch.
+- [cobrewind](https://github.com/cobolverse/cobrewind) - A time-travel debugger for COBOL that can step backward.
 
 ### Analysis and Reverse Engineering
 
@@ -118,10 +123,14 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [mapa](https://github.com/cschneid-the-elder/mapa) - Mainframe application portfolio analysis with ANTLR grammars for COBOL, CICS, Db2, IMS and JCL.
 - [SonarQube custom rules examples](https://github.com/SonarSource/sonar-custom-rules-examples) - How to write your own SonarQube static analysis rules, including for COBOL.
 - [Semgrep rules (akabe1)](https://github.com/akabe1/akabe1-semgrep-rules) - Semgrep rule collection that includes COBOL vulnerability checks.
+- [cobredef](https://github.com/cobolverse/cobredef) - A static checker that catches a number read through the wrong REDEFINES view.
+- [cobprune](https://github.com/cobolverse/cobprune) - Removes unused data items from COBOL programs without changing the record layout.
 
 ### Package Managers
 
 - [COBOLget](https://github.com/OlegKunitsyn/cobolget) - Package manager for GnuCOBOL libraries.
+- [cobpkg](https://github.com/cobolverse/cobpkg) - A Cargo-style package manager for COBOL.
+- [cobstd](https://github.com/cobolverse/cobstd) - A standard library for COBOL written in COBOL.
 
 ## Testing
 
@@ -140,6 +149,10 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [crustsmith](https://github.com/cobolverse/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
 - [COBOL Bench](https://github.com/cobolverse/cobol-bench) - Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site.
 - [cutlass](https://github.com/cobolverse/cutlass) - Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI.
+- [cobcov](https://github.com/cobolverse/cobcov) - Code coverage for COBOL programs, down to branches.
+- [cobreduce](https://github.com/cobolverse/cobreduce) - A C-Reduce-style test case reducer for COBOL: shrinks a failing program to a minimal repro.
+- [cobol-in-the-wild](https://github.com/cobolverse/cobol-in-the-wild) - Real-world COBOL programs run through several compilers and compared.
+- [punchcard](https://github.com/cobolverse/punchcard) - Run COBOL as GitHub Actions steps.
 
 ## Data and Interoperability
 
@@ -172,6 +185,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Open COBOL ESQL](https://github.com/opensourcecobol/Open-COBOL-ESQL) - Embedded SQL precompiler and runtime for COBOL with PostgreSQL.
 - [GixSQL](https://github.com/mridoni/gixsql) - ESQL preprocessor and runtimes for GnuCOBOL with PostgreSQL, ODBC, MySQL, Oracle and SQLite.
 - [Open COBOL ESQL 4J](https://github.com/opensourcecobol/Open-COBOL-ESQL-4j) - Embedded SQL for opensource COBOL 4J and PostgreSQL (archived).
+- [kafkafh](https://github.com/cobolverse/kafkafh) - Kafka topics read and written as COBOL sequential files.
 
 ## Web, Cloud and Serverless
 
@@ -275,6 +289,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [GIBSON](https://github.com/kmilne40/GIBSON) - Simulated z/OS mainframe for learning and security practice.
 - [COBOLC](https://github.com/cobolverse/cobolc) - A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly.
 - [couple-relay](https://github.com/cobolverse/couple-relay) - An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other.
+- [cobweb](https://github.com/cobolverse/cobweb) - A COBOL playground styled as a 1960s machine room.
 
 ## Courses and Tutorials
 
