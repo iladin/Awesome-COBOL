@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>180 resources across 16 categories.</sub>
+<sub>181 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -56,8 +56,9 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Cobweb](https://github.com/cloudflare/cobweb) - COBOL to WebAssembly compiler from Cloudflare, built on GnuCOBOL and Emscripten.
 - [Otterkit](https://github.com/otterkit/otterkit-cobol) - Standard COBOL 2023 compiler for 64-bit environments targeting .NET (archived).
 - [CobolScript](https://github.com/ajlopez/CobolScript) - Experimental COBOL compiler to JavaScript.
-- [Ferrobol](https://github.com/iladin/ferrobol) - A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime.
-- [ourobol](https://github.com/iladin/ourobol) - A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output.
+- [Ferrobol](https://github.com/cobolverse/ferrobol) - A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime.
+- [ourobol](https://github.com/cobolverse/ourobol) - A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output.
+- [cobol2rust](https://github.com/cobolverse/cobol2rust) - A COBOL-to-Rust transpiler in one dependency-free Python file, with a feature audit checked against GnuCOBOL and a browser playground.
 
 ### Commercial
 
@@ -103,7 +104,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [tree-sitter-cobol](https://github.com/yutaro-sakamoto/tree-sitter-cobol) - Tree-sitter grammar for COBOL, for fast editor highlighting and code navigation.
 - [tree-sitter-cobol-enterprise](https://github.com/Spantree/tree-sitter-cobol-enterprise) - Tree-sitter grammar for IBM Enterprise COBOL including EXEC CICS and EXEC SQL.
 - [go-pic](https://github.com/foundatn-io/go-pic) - Parses COBOL PIC clauses and generates Go structs.
-- [cobfront](https://github.com/iladin/cobfront) - A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON.
+- [cobfront](https://github.com/cobolverse/cobfront) - A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON.
 
 ### Debuggers
 
@@ -135,10 +136,10 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Robot Framework Mainframe 3270 Library](https://github.com/MarketSquare/Robot-Framework-Mainframe-3270-Library) - Drive 3270 terminal screens from Robot Framework tests.
 - [tnz](https://github.com/IBM/tnz) - IBM's Python TN3270 library for scripting and automating mainframe screens.
 - [unit-testing-cobol](https://github.com/xpmatteo/unit-testing-cobol) - Learning COBOL by practicing test-driven development.
-- [cobsmith](https://github.com/iladin/cobsmith) - A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers.
-- [crustsmith](https://github.com/iladin/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
-- [COBOL Bench](https://github.com/iladin/cobol-bench) - Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site.
-- [cutlass](https://github.com/iladin/cutlass) - Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI.
+- [cobsmith](https://github.com/cobolverse/cobsmith) - A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers.
+- [crustsmith](https://github.com/cobolverse/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
+- [COBOL Bench](https://github.com/cobolverse/cobol-bench) - Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site.
+- [cutlass](https://github.com/cobolverse/cutlass) - Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI.
 
 ## Data and Interoperability
 
@@ -272,8 +273,8 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [TicTacTOBOL](https://github.com/ShaunLawrie/TicTacTOBOL) - Tic-tac-toe in COBOL, written for learning.
 - [LDPL](https://github.com/Lartu/ldpl) - A COBOL-inspired language that compiles to C++.
 - [GIBSON](https://github.com/kmilne40/GIBSON) - Simulated z/OS mainframe for learning and security practice.
-- [COBOLC](https://github.com/iladin/cobolc) - A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly.
-- [couple-relay](https://github.com/iladin/couple-relay) - An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other.
+- [COBOLC](https://github.com/cobolverse/cobolc) - A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly.
+- [couple-relay](https://github.com/cobolverse/couple-relay) - An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other.
 
 ## Courses and Tutorials
 

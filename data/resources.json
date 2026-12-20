@@ -56,13 +56,18 @@
             },
             {
               "name": "Ferrobol",
-              "url": "https://github.com/iladin/ferrobol",
+              "url": "https://github.com/cobolverse/ferrobol",
               "desc": "A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime."
             },
             {
               "name": "ourobol",
-              "url": "https://github.com/iladin/ourobol",
+              "url": "https://github.com/cobolverse/ourobol",
               "desc": "A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output."
+            },
+            {
+              "name": "cobol2rust",
+              "url": "https://github.com/cobolverse/cobol2rust",
+              "desc": "A COBOL-to-Rust transpiler in one dependency-free Python file, with a feature audit checked against GnuCOBOL and a browser playground."
             }
           ]
         },
@@ -232,7 +237,7 @@
             },
             {
               "name": "cobfront",
-              "url": "https://github.com/iladin/cobfront",
+              "url": "https://github.com/cobolverse/cobfront",
               "desc": "A COBOL front end in Rust: fixed and free source formats, COPY and REPLACE expansion, a parser and one AST, with a CLI that prints the AST as JSON."
             }
           ]
@@ -347,22 +352,22 @@
         },
         {
           "name": "cobsmith",
-          "url": "https://github.com/iladin/cobsmith",
+          "url": "https://github.com/cobolverse/cobsmith",
           "desc": "A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers."
         },
         {
           "name": "crustsmith",
-          "url": "https://github.com/iladin/crustsmith",
+          "url": "https://github.com/cobolverse/crustsmith",
           "desc": "A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers."
         },
         {
           "name": "COBOL Bench",
-          "url": "https://github.com/iladin/cobol-bench",
+          "url": "https://github.com/cobolverse/cobol-bench",
           "desc": "Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site."
         },
         {
           "name": "cutlass",
-          "url": "https://github.com/iladin/cutlass",
+          "url": "https://github.com/cobolverse/cutlass",
           "desc": "Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI."
         }
       ]
@@ -853,12 +858,12 @@
         },
         {
           "name": "COBOLC",
-          "url": "https://github.com/iladin/cobolc",
+          "url": "https://github.com/cobolverse/cobolc",
           "desc": "A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly."
         },
         {
           "name": "couple-relay",
-          "url": "https://github.com/iladin/couple-relay",
+          "url": "https://github.com/cobolverse/couple-relay",
           "desc": "An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other."
         }
       ]
