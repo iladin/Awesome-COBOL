@@ -316,6 +316,11 @@
               "desc": "A static checker that catches a number read through the wrong REDEFINES view."
             },
             {
+              "name": "cobmigrate",
+              "url": "https://github.com/cobolverse/cobmigrate",
+              "desc": "Finds Micro Focus-only and IBM-only COBOL and rewrites it in portable COBOL."
+            },
+            {
               "name": "cobprune",
               "url": "https://github.com/cobolverse/cobprune",
               "desc": "Removes unused data items from COBOL programs without changing the record layout."

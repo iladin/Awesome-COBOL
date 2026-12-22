@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>196 resources across 16 categories.</sub>
+<sub>197 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -124,6 +124,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [SonarQube custom rules examples](https://github.com/SonarSource/sonar-custom-rules-examples) - How to write your own SonarQube static analysis rules, including for COBOL.
 - [Semgrep rules (akabe1)](https://github.com/akabe1/akabe1-semgrep-rules) - Semgrep rule collection that includes COBOL vulnerability checks.
 - [cobredef](https://github.com/cobolverse/cobredef) - A static checker that catches a number read through the wrong REDEFINES view.
+- [cobmigrate](https://github.com/cobolverse/cobmigrate) - Finds Micro Focus-only and IBM-only COBOL and rewrites it in portable COBOL.
 - [cobprune](https://github.com/cobolverse/cobprune) - Removes unused data items from COBOL programs without changing the record layout.
 
 ### Package Managers
