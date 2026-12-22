@@ -515,6 +515,11 @@
               "name": "go-ebcdic",
               "url": "https://github.com/indece-official/go-ebcdic",
               "desc": "Go package and CLI for transcoding EBCDIC and UTF-8."
+            },
+            {
+              "name": "cobdata",
+              "url": "https://github.com/cobolverse/cobdata",
+              "desc": "Converts COBOL files to JSON, CSV, Parquet, Avro or Kafka messages with a copybook, and back to the same bytes."
             }
           ]
         },
@@ -736,6 +741,11 @@
               "desc": "Open source Linux version of the ISPF dialog manager."
             },
             {
+              "name": "cobjcl",
+              "url": "https://github.com/cobolverse/cobjcl",
+              "desc": "Runs HP 3000 (MPE/iX) job streams on Linux, as a GitHub Action or in the browser; the runner is written in COBOL."
+            },
+            {
               "name": "moshix/mvs",
               "url": "https://github.com/moshix/mvs",
               "desc": "A big grab bag of useful mainframe tools and notes."
@@ -799,6 +809,11 @@
           "name": "cobol-mcp",
           "url": "https://github.com/cobolverse/cobol-mcp",
           "desc": "An MCP server that lets Claude, or any MCP client, compile, run, test, trace and reduce COBOL with real compilers."
+        },
+        {
+          "name": "rustproof",
+          "url": "https://github.com/cobolverse/rustproof",
+          "desc": "Has Claude rewrite a COBOL program as readable Rust, then fuzzes both and sends every difference back until none are found."
         },
         {
           "name": "Zorse",
