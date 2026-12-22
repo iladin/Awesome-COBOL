@@ -321,6 +321,11 @@
               "desc": "Finds Micro Focus-only and IBM-only COBOL and rewrites it in portable COBOL."
             },
             {
+              "name": "cobsem",
+              "url": "https://github.com/cobolverse/cobsem",
+              "desc": "A semantic diff for COBOL: says which fields moved, which conditions changed and which programs a copybook change reaches."
+            },
+            {
               "name": "cobprune",
               "url": "https://github.com/cobolverse/cobprune",
               "desc": "Removes unused data items from COBOL programs without changing the record layout."
@@ -344,6 +349,11 @@
               "name": "cobstd",
               "url": "https://github.com/cobolverse/cobstd",
               "desc": "A standard library for COBOL written in COBOL."
+            },
+            {
+              "name": "corn",
+              "url": "https://github.com/cobolverse/corn",
+              "desc": "One command that builds, tests, measures coverage, lints and debugs COBOL by driving the other cobolverse tools."
             }
           ]
         }
@@ -784,6 +794,11 @@
           "name": "COBOLEval",
           "url": "https://github.com/zorse-project/COBOLEval",
           "desc": "Benchmark for evaluating LLM-generated COBOL."
+        },
+        {
+          "name": "cobol-mcp",
+          "url": "https://github.com/cobolverse/cobol-mcp",
+          "desc": "An MCP server that lets Claude, or any MCP client, compile, run, test, trace and reduce COBOL with real compilers."
         },
         {
           "name": "Zorse",
