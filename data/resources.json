@@ -461,6 +461,11 @@
           "desc": "Measures how much of the COBOL standard each open compiler implements, one small program per feature, with a public scoreboard."
         },
         {
+          "name": "bug-museum",
+          "url": "https://github.com/cobolverse/bug-museum",
+          "desc": "A museum of COBOL compiler bugs: each with its smallest program, the story of how it was found, and what each open compiler makes of it today."
+        },
+        {
           "name": "punchcard",
           "url": "https://github.com/cobolverse/punchcard",
           "desc": "Run COBOL as GitHub Actions steps."
