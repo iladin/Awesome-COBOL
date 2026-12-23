@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>197 resources across 16 categories.</sub>
+<sub>202 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -126,6 +126,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [cobredef](https://github.com/cobolverse/cobredef) - A static checker that catches a number read through the wrong REDEFINES view.
 - [cobmigrate](https://github.com/cobolverse/cobmigrate) - Finds Micro Focus-only and IBM-only COBOL and rewrites it in portable COBOL.
 - [cobprune](https://github.com/cobolverse/cobprune) - Removes unused data items from COBOL programs without changing the record layout.
+- [cobolt](https://github.com/cobolverse/cobolt) - A compiler explorer for COBOL: one program, and what each open COBOL compiler makes of it, side by side and line by line.
 
 ### Package Managers
 
@@ -153,6 +154,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [cobcov](https://github.com/cobolverse/cobcov) - Code coverage for COBOL programs, down to branches.
 - [cobreduce](https://github.com/cobolverse/cobreduce) - A C-Reduce-style test case reducer for COBOL: shrinks a failing program to a minimal repro.
 - [cobol-in-the-wild](https://github.com/cobolverse/cobol-in-the-wild) - Real-world COBOL programs run through several compilers and compared.
+- [cobol-conformance](https://github.com/cobolverse/cobol-conformance) - Measures how much of the COBOL standard each open compiler implements, one small program per feature, with a public scoreboard.
 - [punchcard](https://github.com/cobolverse/punchcard) - Run COBOL as GitHub Actions steps.
 
 ## Data and Interoperability
@@ -233,6 +235,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [docker-ubuntu-hercules-mvs](https://github.com/RattyDAVE/docker-ubuntu-hercules-mvs) - Hercules and MVS in an Ubuntu container.
 - [z390](https://github.com/z390development/z390) - Portable mainframe assembler and emulator that runs on Java.
 - [lspf](https://github.com/daniel64/lspf) - Open source Linux version of the ISPF dialog manager.
+- [cobjcl](https://github.com/cobolverse/cobjcl) - Runs HP 3000 (MPE/iX) job streams on Linux, as a GitHub Action or in the browser; the runner is written in COBOL.
 - [moshix/mvs](https://github.com/moshix/mvs) - A big grab bag of useful mainframe tools and notes.
 
 ### Terminals and Fonts
@@ -291,6 +294,8 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [COBOLC](https://github.com/cobolverse/cobolc) - A C compiler written in COBOL that compiles LLVM IR to COBOL, with DOOM running in the browser by way of COBOL and WebAssembly.
 - [couple-relay](https://github.com/cobolverse/couple-relay) - An MCP server written in COBOL and built with gcobol that lets two AI assistants leave notes for each other.
 - [cobweb](https://github.com/cobolverse/cobweb) - A COBOL playground styled as a 1960s machine room.
+- [late-operator](https://github.com/cobolverse/late-operator) - A mystery game written in COBOL: a night shift in 1986 with a 3270 terminal, a telephone and a rack of tapes, played in the browser.
+- [cobtune](https://github.com/cobolverse/cobtune) - A sound player written in COBOL and run in the browser; edit the COBOL and the song changes.
 
 ## Courses and Tutorials
 
