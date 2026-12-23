@@ -329,6 +329,11 @@
               "name": "cobprune",
               "url": "https://github.com/cobolverse/cobprune",
               "desc": "Removes unused data items from COBOL programs without changing the record layout."
+            },
+            {
+              "name": "cobolt",
+              "url": "https://github.com/cobolverse/cobolt",
+              "desc": "A compiler explorer for COBOL: one program, and what each open COBOL compiler makes of it, side by side and line by line."
             }
           ]
         },
@@ -444,6 +449,11 @@
           "name": "cobol-in-the-wild",
           "url": "https://github.com/cobolverse/cobol-in-the-wild",
           "desc": "Real-world COBOL programs run through several compilers and compared."
+        },
+        {
+          "name": "cobol-conformance",
+          "url": "https://github.com/cobolverse/cobol-conformance",
+          "desc": "Measures how much of the COBOL standard each open compiler implements, one small program per feature, with a public scoreboard."
         },
         {
           "name": "punchcard",
@@ -975,6 +985,16 @@
           "name": "cobweb",
           "url": "https://github.com/cobolverse/cobweb",
           "desc": "A COBOL playground styled as a 1960s machine room."
+        },
+        {
+          "name": "late-operator",
+          "url": "https://github.com/cobolverse/late-operator",
+          "desc": "A mystery game written in COBOL: a night shift in 1986 with a 3270 terminal, a telephone and a rack of tapes, played in the browser."
+        },
+        {
+          "name": "cobtune",
+          "url": "https://github.com/cobolverse/cobtune",
+          "desc": "A sound player written in COBOL and run in the browser; edit the COBOL and the song changes."
         }
       ]
     },
