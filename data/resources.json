@@ -431,6 +431,11 @@
           "desc": "Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site."
         },
         {
+          "name": "cobexam",
+          "url": "https://github.com/cobolverse/cobexam",
+          "desc": "An exam for AI models: fix, translate and explain COBOL programs, graded by running every answer against GnuCOBOL on hidden inputs."
+        },
+        {
           "name": "cutlass",
           "url": "https://github.com/cobolverse/cutlass",
           "desc": "Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI."

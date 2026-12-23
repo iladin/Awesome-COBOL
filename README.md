@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>207 resources across 16 categories.</sub>
+<sub>208 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -152,6 +152,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [cobsmith](https://github.com/cobolverse/cobsmith) - A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers.
 - [crustsmith](https://github.com/cobolverse/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
 - [COBOL Bench](https://github.com/cobolverse/cobol-bench) - Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site.
+- [cobexam](https://github.com/cobolverse/cobexam) - An exam for AI models: fix, translate and explain COBOL programs, graded by running every answer against GnuCOBOL on hidden inputs.
 - [cutlass](https://github.com/cobolverse/cutlass) - Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI.
 - [cobcov](https://github.com/cobolverse/cobcov) - Code coverage for COBOL programs, down to branches.
 - [cobreduce](https://github.com/cobolverse/cobreduce) - A C-Reduce-style test case reducer for COBOL: shrinks a failing program to a minimal repro.
