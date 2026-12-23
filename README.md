@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>207 resources across 16 categories.</sub>
+<sub>208 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -157,6 +157,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [cobreduce](https://github.com/cobolverse/cobreduce) - A C-Reduce-style test case reducer for COBOL: shrinks a failing program to a minimal repro.
 - [cobol-in-the-wild](https://github.com/cobolverse/cobol-in-the-wild) - Real-world COBOL programs run through several compilers and compared.
 - [cobol-conformance](https://github.com/cobolverse/cobol-conformance) - Measures how much of the COBOL standard each open compiler implements, one small program per feature, with a public scoreboard.
+- [bug-museum](https://github.com/cobolverse/bug-museum) - A museum of COBOL compiler bugs: each with its smallest program, the story of how it was found, and what each open compiler makes of it today.
 - [punchcard](https://github.com/cobolverse/punchcard) - Run COBOL as GitHub Actions steps.
 
 ## Data and Interoperability
