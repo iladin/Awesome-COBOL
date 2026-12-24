@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>209 resources across 16 categories.</sub>
+<sub>210 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -193,6 +193,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Open COBOL ESQL](https://github.com/opensourcecobol/Open-COBOL-ESQL) - Embedded SQL precompiler and runtime for COBOL with PostgreSQL.
 - [GixSQL](https://github.com/mridoni/gixsql) - ESQL preprocessor and runtimes for GnuCOBOL with PostgreSQL, ODBC, MySQL, Oracle and SQLite.
 - [Open COBOL ESQL 4J](https://github.com/opensourcecobol/Open-COBOL-ESQL-4j) - Embedded SQL for opensource COBOL 4J and PostgreSQL (archived).
+- [cobsql](https://github.com/cobolverse/cobsql) - EXEC SQL preprocessor and runtime for GnuCOBOL, written in COBOL, with SQLite and PostgreSQL drivers and DB2 SQLCODEs.
 - [kafkafh](https://github.com/cobolverse/kafkafh) - Kafka topics read and written as COBOL sequential files.
 
 ## Web, Cloud and Serverless
