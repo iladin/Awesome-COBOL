@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>203 resources across 16 categories.</sub>
+<sub>209 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -125,6 +125,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Semgrep rules (akabe1)](https://github.com/akabe1/akabe1-semgrep-rules) - Semgrep rule collection that includes COBOL vulnerability checks.
 - [cobredef](https://github.com/cobolverse/cobredef) - A static checker that catches a number read through the wrong REDEFINES view.
 - [cobmigrate](https://github.com/cobolverse/cobmigrate) - Finds Micro Focus-only and IBM-only COBOL and rewrites it in portable COBOL.
+- [cobsem](https://github.com/cobolverse/cobsem) - A semantic diff for COBOL: says which fields moved, which conditions changed and which programs a copybook change reaches.
 - [cobprune](https://github.com/cobolverse/cobprune) - Removes unused data items from COBOL programs without changing the record layout.
 - [cobolt](https://github.com/cobolverse/cobolt) - A compiler explorer for COBOL: one program, and what each open COBOL compiler makes of it, side by side and line by line.
 
@@ -133,6 +134,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [COBOLget](https://github.com/OlegKunitsyn/cobolget) - Package manager for GnuCOBOL libraries.
 - [cobpkg](https://github.com/cobolverse/cobpkg) - A Cargo-style package manager for COBOL.
 - [cobstd](https://github.com/cobolverse/cobstd) - A standard library for COBOL written in COBOL.
+- [corn](https://github.com/cobolverse/corn) - One command that builds, tests, measures coverage, lints and debugs COBOL by driving the other cobolverse tools.
 
 ## Testing
 
@@ -150,6 +152,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [cobsmith](https://github.com/cobolverse/cobsmith) - A csmith-style generator in Python that emits random, seed-reproducible COBOL programs that compile with GnuCOBOL, for fuzzing compilers.
 - [crustsmith](https://github.com/cobolverse/crustsmith) - A Rust rewrite and superset of cobsmith that generates random, valid COBOL 85/2002/2014 programs for fuzzing compilers and analyzers.
 - [COBOL Bench](https://github.com/cobolverse/cobol-bench) - Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site.
+- [cobexam](https://github.com/cobolverse/cobexam) - An exam for AI models: fix, translate and explain COBOL programs, graded by running every answer against GnuCOBOL on hidden inputs.
 - [cutlass](https://github.com/cobolverse/cutlass) - Unit tests written in COBOL that run on GnuCOBOL, gcobol, cobol2rust and ferrobol, with paragraph mocks and JUnit XML output for CI.
 - [cobcov](https://github.com/cobolverse/cobcov) - Code coverage for COBOL programs, down to branches.
 - [cobreduce](https://github.com/cobolverse/cobreduce) - A C-Reduce-style test case reducer for COBOL: shrinks a failing program to a minimal repro.
@@ -175,6 +178,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [RCOBOLDI](https://github.com/thospfuller/rcoboldi) - Import COBOL copybook data files into R data frames.
 - [Ballerina copybook module](https://github.com/ballerina-platform/module-ballerinax-copybook) - Convert copybook data to JSON and back in Ballerina.
 - [go-ebcdic](https://github.com/indece-official/go-ebcdic) - Go package and CLI for transcoding EBCDIC and UTF-8.
+- [cobdata](https://github.com/cobolverse/cobdata) - Converts COBOL files to JSON, CSV, Parquet, Avro or Kafka messages with a copybook, and back to the same bytes.
 
 ### Language Bridges
 
@@ -256,6 +260,8 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Legacy Modernization Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents) - Microsoft sample using AI agents to migrate COBOL to Java Quarkus.
 - [Modernize legacy code with GitHub Copilot](https://github.com/skills/modernize-your-legacy-code-with-github-copilot) - GitHub Skills exercise that converts a COBOL accounting system to Node.js.
 - [COBOLEval](https://github.com/zorse-project/COBOLEval) - Benchmark for evaluating LLM-generated COBOL.
+- [cobol-mcp](https://github.com/cobolverse/cobol-mcp) - An MCP server that lets Claude, or any MCP client, compile, run, test, trace and reduce COBOL with real compilers.
+- [rustproof](https://github.com/cobolverse/rustproof) - Has Claude rewrite a COBOL program as readable Rust, then fuzzes both and sends every difference back until none are found.
 - [Zorse](https://github.com/zorse-project/zorse) - Open project training LLMs on mainframe languages.
 - [XMainframe](https://github.com/FSoft-AI4Code/XMainframe) - Language model specialized for mainframe modernization.
 - [COBOL Legacy Benchmark Suite](https://github.com/sentientsergio/COBOL-Legacy-Benchmark-Suite) - Realistic COBOL portfolio system built for testing LLM translation tools.

@@ -321,6 +321,11 @@
               "desc": "Finds Micro Focus-only and IBM-only COBOL and rewrites it in portable COBOL."
             },
             {
+              "name": "cobsem",
+              "url": "https://github.com/cobolverse/cobsem",
+              "desc": "A semantic diff for COBOL: says which fields moved, which conditions changed and which programs a copybook change reaches."
+            },
+            {
               "name": "cobprune",
               "url": "https://github.com/cobolverse/cobprune",
               "desc": "Removes unused data items from COBOL programs without changing the record layout."
@@ -349,6 +354,11 @@
               "name": "cobstd",
               "url": "https://github.com/cobolverse/cobstd",
               "desc": "A standard library for COBOL written in COBOL."
+            },
+            {
+              "name": "corn",
+              "url": "https://github.com/cobolverse/corn",
+              "desc": "One command that builds, tests, measures coverage, lints and debugs COBOL by driving the other cobolverse tools."
             }
           ]
         }
@@ -419,6 +429,11 @@
           "name": "COBOL Bench",
           "url": "https://github.com/cobolverse/cobol-bench",
           "desc": "Runtime benchmarks of the programs GnuCOBOL, gcobol, cobol2rust and ferrobol produce, with output checked before timing, OpenTelemetry traces, and a results site."
+        },
+        {
+          "name": "cobexam",
+          "url": "https://github.com/cobolverse/cobexam",
+          "desc": "An exam for AI models: fix, translate and explain COBOL programs, graded by running every answer against GnuCOBOL on hidden inputs."
         },
         {
           "name": "cutlass",
@@ -520,6 +535,11 @@
               "name": "go-ebcdic",
               "url": "https://github.com/indece-official/go-ebcdic",
               "desc": "Go package and CLI for transcoding EBCDIC and UTF-8."
+            },
+            {
+              "name": "cobdata",
+              "url": "https://github.com/cobolverse/cobdata",
+              "desc": "Converts COBOL files to JSON, CSV, Parquet, Avro or Kafka messages with a copybook, and back to the same bytes."
             }
           ]
         },
@@ -804,6 +824,16 @@
           "name": "COBOLEval",
           "url": "https://github.com/zorse-project/COBOLEval",
           "desc": "Benchmark for evaluating LLM-generated COBOL."
+        },
+        {
+          "name": "cobol-mcp",
+          "url": "https://github.com/cobolverse/cobol-mcp",
+          "desc": "An MCP server that lets Claude, or any MCP client, compile, run, test, trace and reduce COBOL with real compilers."
+        },
+        {
+          "name": "rustproof",
+          "url": "https://github.com/cobolverse/rustproof",
+          "desc": "Has Claude rewrite a COBOL program as readable Rust, then fuzzes both and sends every difference back until none are found."
         },
         {
           "name": "Zorse",
