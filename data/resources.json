@@ -316,9 +316,19 @@
               "desc": "A static checker that catches a number read through the wrong REDEFINES view."
             },
             {
+              "name": "cobmigrate",
+              "url": "https://github.com/cobolverse/cobmigrate",
+              "desc": "Finds Micro Focus-only and IBM-only COBOL and rewrites it in portable COBOL."
+            },
+            {
               "name": "cobprune",
               "url": "https://github.com/cobolverse/cobprune",
               "desc": "Removes unused data items from COBOL programs without changing the record layout."
+            },
+            {
+              "name": "cobolt",
+              "url": "https://github.com/cobolverse/cobolt",
+              "desc": "A compiler explorer for COBOL: one program, and what each open COBOL compiler makes of it, side by side and line by line."
             }
           ]
         },
@@ -429,6 +439,16 @@
           "name": "cobol-in-the-wild",
           "url": "https://github.com/cobolverse/cobol-in-the-wild",
           "desc": "Real-world COBOL programs run through several compilers and compared."
+        },
+        {
+          "name": "cobol-conformance",
+          "url": "https://github.com/cobolverse/cobol-conformance",
+          "desc": "Measures how much of the COBOL standard each open compiler implements, one small program per feature, with a public scoreboard."
+        },
+        {
+          "name": "bug-museum",
+          "url": "https://github.com/cobolverse/bug-museum",
+          "desc": "A museum of COBOL compiler bugs: each with its smallest program, the story of how it was found, and what each open compiler makes of it today."
         },
         {
           "name": "punchcard",
@@ -721,6 +741,11 @@
               "desc": "Open source Linux version of the ISPF dialog manager."
             },
             {
+              "name": "cobjcl",
+              "url": "https://github.com/cobolverse/cobjcl",
+              "desc": "Runs HP 3000 (MPE/iX) job streams on Linux, as a GitHub Action or in the browser; the runner is written in COBOL."
+            },
+            {
               "name": "moshix/mvs",
               "url": "https://github.com/moshix/mvs",
               "desc": "A big grab bag of useful mainframe tools and notes."
@@ -940,6 +965,16 @@
           "name": "cobweb",
           "url": "https://github.com/cobolverse/cobweb",
           "desc": "A COBOL playground styled as a 1960s machine room."
+        },
+        {
+          "name": "late-operator",
+          "url": "https://github.com/cobolverse/late-operator",
+          "desc": "A mystery game written in COBOL: a night shift in 1986 with a 3270 terminal, a telephone and a rack of tapes, played in the browser."
+        },
+        {
+          "name": "cobtune",
+          "url": "https://github.com/cobolverse/cobtune",
+          "desc": "A sound player written in COBOL and run in the browser; edit the COBOL and the song changes."
         }
       ]
     },
