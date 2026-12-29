@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>210 resources across 16 categories.</sub>
+<sub>211 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -304,6 +304,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [cobweb](https://github.com/cobolverse/cobweb) - A COBOL playground styled as a 1960s machine room.
 - [late-operator](https://github.com/cobolverse/late-operator) - A mystery game written in COBOL: a night shift in 1986 with a 3270 terminal, a telephone and a rack of tapes, played in the browser.
 - [cobtune](https://github.com/cobolverse/cobtune) - A sound player written in COBOL and run in the browser; edit the COBOL and the song changes.
+- [living-galaxy](https://github.com/cobolverse/living-galaxy) - A galaxy to fly through in the browser: COBOL makes the stars, runs their history and draws every pixel on the GPU.
 
 ## Courses and Tutorials
 

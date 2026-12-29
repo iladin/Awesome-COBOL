@@ -1010,6 +1010,11 @@
           "name": "cobtune",
           "url": "https://github.com/cobolverse/cobtune",
           "desc": "A sound player written in COBOL and run in the browser; edit the COBOL and the song changes."
+        },
+        {
+          "name": "living-galaxy",
+          "url": "https://github.com/cobolverse/living-galaxy",
+          "desc": "A galaxy to fly through in the browser: COBOL makes the stars, runs their history and draws every pixel on the GPU."
         }
       ]
     },
