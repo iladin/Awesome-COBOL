@@ -6,7 +6,7 @@
 
 COBOL has been running the world's banks, insurers and governments since 1959. This list collects everything you need to write, test, run, understand and modernize it. **Browse it as a searchable site at [iladin.github.io/Awesome-COBOL](https://iladin.github.io/Awesome-COBOL/).**
 
-<sub>212 resources across 16 categories.</sub>
+<sub>213 resources across 16 categories.</sub>
 
 ## Contents
 
@@ -59,6 +59,7 @@ COBOL has been running the world's banks, insurers and governments since 1959. T
 - [Ferrobol](https://github.com/cobolverse/ferrobol) - A COBOL compiler in Rust with a bytecode VM and a Cranelift backend that builds standalone Windows x64 executables with no runtime.
 - [ourobol](https://github.com/cobolverse/ourobol) - A self-hosting COBOL compiler written in COBOL that emits C; gcobol and GnuCOBOL bootstraps produce byte-identical output.
 - [cobasm](https://github.com/cobolverse/cobasm) - A COBOL compiler in one Python file that writes commented x86-64 assembly for Linux; its programs are static binaries with no C library.
+- [cobqed](https://github.com/cobolverse/cobqed) - A COBOL compiler with a Coq proof that the x86-64 program it makes does what the source says, from the text to the bytes of the file.
 - [cobol2rust](https://github.com/cobolverse/cobol2rust) - A COBOL-to-Rust transpiler in one dependency-free Python file, with a feature audit checked against GnuCOBOL and a browser playground.
 - [cobgl](https://github.com/cobolverse/cobgl) - A COBOL compiler whose OBJECT-COMPUTER is the GPU.
 - [COBOL++ (cobolpp)](https://github.com/cobolverse/cobolpp) - Goroutines, channels and pattern matching for COBOL, translated to plain COBOL.

@@ -70,6 +70,11 @@
               "desc": "A COBOL compiler in one Python file that writes commented x86-64 assembly for Linux; its programs are static binaries with no C library."
             },
             {
+              "name": "cobqed",
+              "url": "https://github.com/cobolverse/cobqed",
+              "desc": "A COBOL compiler with a Coq proof that the x86-64 program it makes does what the source says, from the text to the bytes of the file."
+            },
+            {
               "name": "cobol2rust",
               "url": "https://github.com/cobolverse/cobol2rust",
               "desc": "A COBOL-to-Rust transpiler in one dependency-free Python file, with a feature audit checked against GnuCOBOL and a browser playground."
